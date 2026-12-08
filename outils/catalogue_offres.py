@@ -42,7 +42,7 @@ LIBELLES_TYPES = {
     "BASE_WEEKEND": "Base Week-end", "HC_WEEKEND": "HC Week-end", "HC_NUIT_WEEKEND": "HC Nuit & Week-end",
 }
 CHAMPS_OFFRE = ("offer_name", "offer_type", "valid_from", "valid_until", "special_conditions", "warning",
-                "deprecated", "offer_url", "power_variants")
+                "deprecated", "offer_url", "source", "power_variants")
 PRIX_MAX = 3.0  # €/kWh : au-delà, saisie très probablement fausse
 ABONNEMENT_MAX = 500.0  # €/mois
 
@@ -303,7 +303,13 @@ def fusionner(existant: dict | None, contribution: dict) -> dict:
     """
     res = copy.deepcopy(existant) if existant else {"provider_name": contribution["provider_name"], "offers": []}
     offres = {cle_offre(o): o for o in res.get("offers", [])}
+    # La source vaut pour les seules grilles de la contribution : elle est portée par chacune d'elles,
+    # sans remplacer celle du fichier (qui décrit les autres grilles)
+    source = " ".join(x for x in (str(contribution.get("data_source") or "").strip(),
+                                  f"(relevé du {contribution['extraction_date']})" if contribution.get("extraction_date") else "") if x)
     for o in contribution.get("offers", []):
+        if source and not o.get("source"):
+            o = {**o, "source": source}
         if o.get("deprecated") and not o.get("power_variants"):
             for a in offres.values():
                 if _meme_offre(a, o) and not a.get("valid_until"):
@@ -317,9 +323,10 @@ def fusionner(existant: dict | None, contribution: dict) -> dict:
                     a["valid_until"] = date.fromordinal(date.fromisoformat(o["valid_from"]).toordinal() - 1).isoformat()
         offres[cle_offre(o)] = normaliser_offre(o)
     res["offers"] = trier_offres([normaliser_offre(o) for o in offres.values()])
-    for k in ("data_source", "extraction_date"):
-        if contribution.get(k):
-            res[k] = contribution[k]
+    if not existant:  # nouveau fournisseur : la source de la contribution décrit tout le fichier
+        for k in ("data_source", "extraction_date"):
+            if contribution.get(k):
+                res[k] = contribution[k]
     return res
 
 

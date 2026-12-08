@@ -120,12 +120,28 @@ class Regroupement(unittest.TestCase):
         self.assertEqual(avert, ["offre 1 (Tarif Bleu), 3, 6, 9 kVA (3 puissances) : champs ignorés ['super_hc_price']"])
 
 
+class Sources(unittest.TestCase):
+    def test_la_source_du_fichier_est_gardee_chaque_grille_a_la_sienne(self):
+        avant = {**edf(tempo("2025-02-01")), "data_source": "Amorçage MyElectricalData"}
+        contribution = {**edf(tempo("2026-08-01", tempo_red_hp=0.75)), "data_source": "https://edf.fr/grille.pdf",
+                        "extraction_date": "2026-12-08"}
+        apres = fusionner(avant, contribution)
+        self.assertEqual(apres["data_source"], "Amorçage MyElectricalData")
+        nouvelle = apres["offers"][-1]
+        self.assertEqual(nouvelle["source"], "https://edf.fr/grille.pdf (relevé du 2026-12-08)")
+        self.assertNotIn("source", apres["offers"][0])
+        self.assertNotIn("source", contribution["offers"][0])  # la contribution n'est pas modifiée
+        neuf = fusionner(None, {**contribution, "provider_name": "Nouveau"})
+        self.assertEqual(neuf["data_source"], "https://edf.fr/grille.pdf")
+
+
 class Contribution(unittest.TestCase):
     def test_corps_d_issue(self):
         corps = ("### Fournisseur\n\nEDF\n\n### Source des prix\n\nhttps://exemple.fr\n\n### JSON des offres\n\n```json\n"
                  + json.dumps(edf(tempo("2027-02-01", tempo_red_hp=0.8))) + "\n```\n")
         ok, texte, data = rapport(corps)
         self.assertTrue(ok, texte)
+        self.assertEqual(data["data_source"], "https://exemple.fr")  # la source de l'issue prime
         self.assertIn("nouvelle grille", texte)
         self.assertIn("| Reprises de la grille existante |", texte)
         ok, texte, _ = rapport(corps.replace("### Fournisseur\n\nEDF", "### Fournisseur\n\nEngie"))

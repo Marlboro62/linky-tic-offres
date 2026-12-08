@@ -21,10 +21,23 @@ RACINE = Path(__file__).resolve().parent.parent
 ETATS = {"nouvelle": "🆕 nouvelle grille", "mise_a_jour": "✏️ mise à jour", "identique": "= identique", "fin": "⛔ fin de validité"}
 
 
+def section(corps: str, titre: str) -> str | None:
+    """Contenu d'une section « ### titre » du formulaire d'issue (jusqu'à la section suivante)."""
+    m = re.search(rf"###\s*{titre}\s*\n(.*?)(?=\n###\s|\Z)", corps, re.S)
+    if not m:
+        return None
+    texte = m.group(1).strip()
+    return texte if texte and texte != "_No response_" else None
+
+
 def lire(corps: str) -> tuple[str | None, dict]:
-    m = re.search(r"###\s*Fournisseur\s*\n+(.+)", corps)
-    fournisseur = m.group(1).strip() if m and m.group(1).strip() != "_No response_" else None
+    fournisseur = section(corps, "Fournisseur")
+    fournisseur = fournisseur.splitlines()[0].strip() if fournisseur else None
     data = extraire_json(corps)
+    # La « Source des prix » de l'issue (liens vers les grilles officielles) prime sur le data_source du JSON
+    source = section(corps, "Source des prix")
+    if source and isinstance(data, dict):
+        data["data_source"] = " ; ".join(l.strip() for l in source.splitlines() if l.strip())
     return fournisseur or data.get("provider_name"), data
 
 
