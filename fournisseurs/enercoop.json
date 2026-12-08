@@ -1333,70 +1333,90 @@
   },
   {
    "offer_name": "FlexiWatt Nuit & Week-end",
-   "offer_type": "HC_HP",
+   "offer_type": "HC_NUIT_WEEKEND",
    "valid_from": "2026-02-26",
    "valid_until": "2026-07-31",
+   "warning": "Type corrigé de HC_HP en HC_NUIT_WEEKEND : le week-end est entièrement en heures creuses (MyElectricalData/myelectricaldata_new#256).",
    "power_variants": [
     {
      "power_kva": 3,
      "subscription_price": 9.65,
      "hc_price": 0.16357,
-     "hp_price": 0.29286
+     "hp_price": 0.29286,
+     "hc_price_weekend": 0.16357,
+     "hp_price_weekend": 0.16357
     },
     {
      "power_kva": 6,
      "subscription_price": 15.23,
      "hc_price": 0.16357,
-     "hp_price": 0.29286
+     "hp_price": 0.29286,
+     "hc_price_weekend": 0.16357,
+     "hp_price_weekend": 0.16357
     },
     {
      "power_kva": 9,
      "subscription_price": 20.63,
      "hc_price": 0.16357,
-     "hp_price": 0.29286
+     "hp_price": 0.29286,
+     "hc_price_weekend": 0.16357,
+     "hp_price_weekend": 0.16357
     },
     {
      "power_kva": 12,
      "subscription_price": 26.02,
      "hc_price": 0.16357,
-     "hp_price": 0.29286
+     "hp_price": 0.29286,
+     "hc_price_weekend": 0.16357,
+     "hp_price_weekend": 0.16357
     },
     {
      "power_kva": 15,
      "subscription_price": 31.33,
      "hc_price": 0.16357,
-     "hp_price": 0.29286
+     "hp_price": 0.29286,
+     "hc_price_weekend": 0.16357,
+     "hp_price_weekend": 0.16357
     },
     {
      "power_kva": 18,
      "subscription_price": 36.7,
      "hc_price": 0.16357,
-     "hp_price": 0.29286
+     "hp_price": 0.29286,
+     "hc_price_weekend": 0.16357,
+     "hp_price_weekend": 0.16357
     },
     {
      "power_kva": 24,
      "subscription_price": 48.24,
      "hc_price": 0.16357,
-     "hp_price": 0.29286
+     "hp_price": 0.29286,
+     "hc_price_weekend": 0.16357,
+     "hp_price_weekend": 0.16357
     },
     {
      "power_kva": 30,
      "subscription_price": 59.19,
      "hc_price": 0.16357,
-     "hp_price": 0.29286
+     "hp_price": 0.29286,
+     "hc_price_weekend": 0.16357,
+     "hp_price_weekend": 0.16357
     },
     {
      "power_kva": 36,
      "subscription_price": 70.13,
      "hc_price": 0.16357,
-     "hp_price": 0.29286
+     "hp_price": 0.29286,
+     "hc_price_weekend": 0.16357,
+     "hp_price_weekend": 0.16357
     }
    ]
   },
   {
    "offer_name": "FlexiWatt Nuit & Week-end",
-   "offer_type": "HC_HP",
+   "offer_type": "HC_NUIT_WEEKEND",
    "valid_from": "2026-08-01",
+   "warning": "Type corrigé de HC_HP en HC_NUIT_WEEKEND : le week-end est entièrement en heures creuses (MyElectricalData/myelectricaldata_new#256).",
    "offer_url": "https://www.faq.enercoop.fr/hc/fr/article_attachments/37607556170770",
    "valid_until": null,
    "power_variants": [
@@ -1404,217 +1424,289 @@
      "power_kva": 1,
      "subscription_price": 6.28,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 2,
      "subscription_price": 7.98,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 3,
      "subscription_price": 9.68,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 4,
      "subscription_price": 11.64,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 5,
      "subscription_price": 13.41,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 6,
      "subscription_price": 15.17,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 7,
      "subscription_price": 16.96,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 8,
      "subscription_price": 18.72,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 9,
      "subscription_price": 20.49,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 10,
      "subscription_price": 22.26,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 11,
      "subscription_price": 24.03,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 12,
      "subscription_price": 25.8,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 13,
      "subscription_price": 27.5,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 14,
      "subscription_price": 29.26,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 15,
      "subscription_price": 31.03,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 16,
      "subscription_price": 32.79,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 17,
      "subscription_price": 34.56,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 18,
      "subscription_price": 36.32,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 19,
      "subscription_price": 38.08,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 20,
      "subscription_price": 39.85,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 21,
      "subscription_price": 41.61,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 22,
      "subscription_price": 43.37,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 23,
      "subscription_price": 45.14,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 24,
      "subscription_price": 47.69,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 25,
      "subscription_price": 49.49,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 26,
      "subscription_price": 51.28,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 27,
      "subscription_price": 53.08,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 28,
      "subscription_price": 54.88,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 29,
      "subscription_price": 56.67,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 30,
      "subscription_price": 58.47,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 31,
      "subscription_price": 60.27,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 32,
      "subscription_price": 62.06,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 33,
      "subscription_price": 63.86,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 34,
      "subscription_price": 65.66,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 35,
      "subscription_price": 67.45,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     },
     {
      "power_kva": 36,
      "subscription_price": 69.25,
      "hc_price": 0.1729,
-     "hp_price": 0.30638
+     "hp_price": 0.30638,
+     "hc_price_weekend": 0.1729,
+     "hp_price_weekend": 0.1729
     }
    ]
   }

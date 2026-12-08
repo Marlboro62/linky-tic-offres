@@ -149,6 +149,7 @@ def valider(fichier: Any, *, fournisseur_attendu: str | None = None) -> tuple[li
         vues.add(k)
         if o.get("warning"):
             avert.append(f"{ou} : {o['warning']}")
+        avert += _type_et_nom(ou, str(o.get("offer_name") or ""), t)
         variantes = o.get("power_variants")
         if not isinstance(variantes, list) or not variantes:
             if not o.get("deprecated"):
@@ -188,6 +189,22 @@ def valider(fichier: Any, *, fournisseur_attendu: str | None = None) -> tuple[li
                     avert.append(f"{ov} : {hc} plus cher que {hp} (colonnes inversées ?)")
         avert += _incoherences(ou, [v for v in variantes if isinstance(v, dict)], TYPES[t])
     return regrouper(err), regrouper(avert)
+
+
+TYPES_WEEKEND = ("BASE_WEEKEND", "HC_WEEKEND", "HC_NUIT_WEEKEND")
+
+
+def _type_et_nom(ou: str, nom: str, t: str) -> list[str]:
+    """Type qui contredit le nom de l'offre : erreur fréquente des catalogues et des IA (par exemple « FlexiWatt
+    Nuit & Week-end » typée HC_HP, dont le week-end serait compté en heures pleines : MyElectricalData #256)."""
+    n = nom.casefold().replace("-", " ")
+    avert = []
+    if ("week end" in n or "weekend" in n) and t not in (*TYPES_WEEKEND, "FLEX"):  # une option Flex a sa propre grille
+        avert.append(f"{ou} : type incohérent avec le nom, qui évoque le week-end, alors que {t} n'a pas de prix "
+                     f"week-end (HC_NUIT_WEEKEND, HC_WEEKEND ou BASE_WEEKEND ?)")
+    if "flex" in re.findall(r"[^\W\d_]+", n) and t == "SEASONAL":  # le mot « flex » seul, pas « FlexiWatt »
+        avert.append(f"{ou} : type incohérent avec le nom : une option Flex se type FLEX (catégorie fixée au jour), pas SEASONAL")
+    return avert
 
 
 def _incoherences(ou: str, variantes: list[dict], champs: tuple[str, ...]) -> list[str]:

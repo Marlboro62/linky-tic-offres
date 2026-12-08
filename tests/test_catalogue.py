@@ -148,6 +148,39 @@ class Flex(unittest.TestCase):
         self.assertTrue(any("flex_bonus_hc plus cher que flex_bonus_hp" in a for a in valider(edf(inverse))[1]))
 
 
+class TypeEtNom(unittest.TestCase):
+    """MyElectricalData #256 : « FlexiWatt Nuit & Week-end » typée HC_HP, week-end compté en heures pleines."""
+
+    def hc_hp(self, nom, type_="HC_HP", **extra):
+        return {"provider_name": "Enercoop", "offers": [{"offer_name": nom, "offer_type": type_, "valid_from": "2026-08-01",
+                "valid_until": None, "power_variants": [{"power_kva": 6, "subscription_price": 9.0, "hc_price": 0.17,
+                                                         "hp_price": 0.30, **extra}]}]}
+
+    def test_week_end_type_hc_hp(self):
+        _, avert = valider(self.hc_hp("FlexiWatt Nuit & Week-end"))
+        self.assertTrue(any("évoque le week-end" in a for a in avert), avert)
+        _, avert = valider(self.hc_hp("FlexiWatt Nuit & Week-end", "HC_NUIT_WEEKEND", hc_price_weekend=0.17, hp_price_weekend=0.17))
+        self.assertFalse([a for a in avert if "incohérent" in a])
+        self.assertFalse([a for a in valider(self.hc_hp("FlexiWatt Nuit"))[1] if "incohérent" in a])
+
+    def test_option_flex_en_saisonnier(self):
+        o = {"offer_name": "Zen Week-End - Option Flex", "offer_type": "SEASONAL", "valid_from": "2026-09-15", "valid_until": None,
+             "power_variants": [{"power_kva": 6, "subscription_price": 15.86, "hc_price_summer": 0.1595, "hp_price_summer": 0.2142,
+                                 "hc_price_winter": 0.2142, "hp_price_winter": 0.7467}]}
+        avert = " | ".join(valider(edf(o))[1])
+        self.assertIn("se type FLEX", avert)
+        self.assertIn("évoque le week-end", avert)
+
+    def test_catalogue_enercoop_corrige(self):
+        f = json.loads((Path(__file__).resolve().parent.parent / "fournisseurs" / "enercoop.json").read_text(encoding="utf-8"))
+        flexi = [o for o in f["offers"] if o["offer_name"] == "FlexiWatt Nuit & Week-end"]
+        self.assertEqual({o["offer_type"] for o in flexi}, {"HC_NUIT_WEEKEND"})
+        for o in flexi:
+            for v in o["power_variants"]:
+                self.assertEqual(v["hc_price_weekend"], v["hc_price"])
+                self.assertEqual(v["hp_price_weekend"], v["hc_price"])
+
+
 class Contribution(unittest.TestCase):
     def test_corps_d_issue(self):
         corps = ("### Fournisseur\n\nEDF\n\n### Source des prix\n\nhttps://exemple.fr\n\n### JSON des offres\n\n```json\n"
