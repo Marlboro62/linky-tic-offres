@@ -1,0 +1,39 @@
+name: Contribution d'offres
+description: Proposer des offres nouvelles ou mises à jour pour un fournisseur (format JSON du mode IA)
+title: "[Offres] "
+labels: ["contribution"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci ! Collez le JSON produit par le **mode IA** de l'onglet **Offres** de l'add-on Linky TIC (ou rédigé à la main, au même format).
+        Une vérification automatique répond en commentaire. Un modérateur relit ensuite les prix avec la source avant de les publier.
+  - type: input
+    id: fournisseur
+    attributes:
+      label: Fournisseur
+      description: Nom exact, identique à provider_name dans le JSON (EDF, TotalEnergies…)
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source des prix
+      description: Lien vers la grille tarifaire officielle (PDF ou page du fournisseur)
+    validations:
+      required: true
+  - type: textarea
+    id: offres
+    attributes:
+      label: JSON des offres
+      description: Seulement les grilles nouvelles ou modifiées
+      render: json
+    validations:
+      required: true
+  - type: checkboxes
+    id: verification
+    attributes:
+      label: Vérification
+      options:
+        - label: J'ai comparé les prix (TTC, en €/kWh) et les abonnements (TTC, en €/mois) avec la source
+          required: true

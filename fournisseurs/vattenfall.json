@@ -1,0 +1,237 @@
+{
+ "provider_name": "Vattenfall",
+ "data_source": "Amorçage depuis le catalogue communautaire public de MyElectricalData (myelectricaldata.fr)",
+ "extraction_date": "2026-12-08",
+ "offers": [
+  {
+   "offer_name": "Élec Verte Sérénité",
+   "offer_type": "BASE",
+   "valid_from": "2026-02-05",
+   "valid_until": "2026-10-07",
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 13.03,
+     "base_price": 0.1783
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 16.65,
+     "base_price": 0.1783
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 21.56,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 25.32,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 28.84,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 32.49,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 40.24,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 47.37,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 40.42,
+     "base_price": 0.1771
+    }
+   ]
+  },
+  {
+   "offer_name": "Élec Verte Sérénité",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-02-05",
+   "valid_until": "2026-10-07",
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 13.12,
+     "hc_price": 0.1457,
+     "hp_price": 0.1894
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 16.83,
+     "hc_price": 0.1457,
+     "hp_price": 0.1894
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 21.83,
+     "hc_price": 0.1457,
+     "hp_price": 0.1894
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 25.68,
+     "hc_price": 0.1457,
+     "hp_price": 0.1894
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 29.3,
+     "hc_price": 0.1457,
+     "hp_price": 0.1894
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 33.03,
+     "hc_price": 0.1457,
+     "hp_price": 0.1894
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 40.96,
+     "hc_price": 0.1457,
+     "hp_price": 0.1894
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 48.27,
+     "hc_price": 0.1457,
+     "hp_price": 0.1894
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 55.63,
+     "hc_price": 0.1457,
+     "hp_price": 0.1894
+    }
+   ]
+  },
+  {
+   "offer_name": "Électricité Équilibre Verte",
+   "offer_type": "BASE",
+   "valid_from": "2026-02-05",
+   "valid_until": "2026-10-07",
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 13.03,
+     "base_price": 0.1861
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 16.65,
+     "base_price": 0.1861
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 21.56,
+     "base_price": 0.1849
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 25.32,
+     "base_price": 0.1849
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 28.84,
+     "base_price": 0.1849
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 32.49,
+     "base_price": 0.1849
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 40.24,
+     "base_price": 0.1849
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 47.37,
+     "base_price": 0.1849
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 54.54,
+     "base_price": 0.1849
+    }
+   ]
+  },
+  {
+   "offer_name": "Électricité Équilibre Verte",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-02-05",
+   "valid_until": "2026-10-07",
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 13.12,
+     "hc_price": 0.1517,
+     "hp_price": 0.1979
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 16.83,
+     "hc_price": 0.1517,
+     "hp_price": 0.1979
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 21.83,
+     "hc_price": 0.1517,
+     "hp_price": 0.1979
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 25.68,
+     "hc_price": 0.1517,
+     "hp_price": 0.1979
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 29.3,
+     "hc_price": 0.1517,
+     "hp_price": 0.1979
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 33.03,
+     "hc_price": 0.1517,
+     "hp_price": 0.1979
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 40.96,
+     "hc_price": 0.1517,
+     "hp_price": 0.1979
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 48.27,
+     "hc_price": 0.1517,
+     "hp_price": 0.1979
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 55.63,
+     "hc_price": 0.1517,
+     "hp_price": 0.1979
+    }
+   ]
+  }
+ ]
+}

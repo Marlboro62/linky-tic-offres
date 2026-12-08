@@ -1,0 +1,383 @@
+{
+ "provider_name": "LLUM energie",
+ "data_source": "Amorçage depuis le catalogue communautaire public de MyElectricalData (myelectricaldata.fr)",
+ "extraction_date": "2026-12-08",
+ "offers": [
+  {
+   "offer_name": "Offre BASE (CU4) - Compteurs LINKY communicants",
+   "offer_type": "SEASONAL",
+   "valid_from": "2026-08-01",
+   "offer_url": "https://www.llum.fr/hubfs/grille-tarifaire-particulier_LLUM_-_PART_AOUT_2026_combine.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 12.13,
+     "hc_price_summer": 0.14452,
+     "hp_price_summer": 0.15064,
+     "hc_price_winter": 0.1792,
+     "hp_price_winter": 0.22276
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 15.86,
+     "hc_price_summer": 0.14452,
+     "hp_price_summer": 0.15064,
+     "hc_price_winter": 0.1792,
+     "hp_price_winter": 0.22276
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.88,
+     "hc_price_summer": 0.14452,
+     "hp_price_summer": 0.15064,
+     "hc_price_winter": 0.1792,
+     "hp_price_winter": 0.22276
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.76,
+     "hc_price_summer": 0.14452,
+     "hp_price_summer": 0.15064,
+     "hc_price_winter": 0.1792,
+     "hp_price_winter": 0.22276
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.4,
+     "hc_price_summer": 0.14452,
+     "hp_price_summer": 0.15064,
+     "hc_price_winter": 0.1792,
+     "hp_price_winter": 0.22276
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 31.14,
+     "hc_price_summer": 0.14452,
+     "hp_price_summer": 0.15064,
+     "hc_price_winter": 0.1792,
+     "hp_price_winter": 0.22276
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 39.14,
+     "hc_price_summer": 0.14452,
+     "hp_price_summer": 0.15064,
+     "hc_price_winter": 0.1792,
+     "hp_price_winter": 0.22276
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 46.47,
+     "hc_price_summer": 0.14452,
+     "hp_price_summer": 0.15064,
+     "hc_price_winter": 0.1792,
+     "hp_price_winter": 0.22276
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 53.88,
+     "hc_price_summer": 0.14452,
+     "hp_price_summer": 0.15064,
+     "hc_price_winter": 0.1792,
+     "hp_price_winter": 0.22276
+    }
+   ]
+  },
+  {
+   "offer_name": "Offre BASE - Compteurs électroniques et non-communicants",
+   "offer_type": "BASE",
+   "valid_from": "2026-08-01",
+   "offer_url": "https://www.llum.fr/hubfs/grille-tarifaire-particulier_LLUM_-_PART_AOUT_2026_combine.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 12.13,
+     "base_price": 0.19
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 15.86,
+     "base_price": 0.19
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.88,
+     "base_price": 0.19
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.76,
+     "base_price": 0.19
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.4,
+     "base_price": 0.19
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 31.14,
+     "base_price": 0.19
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 39.14,
+     "base_price": 0.19
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 46.47,
+     "base_price": 0.19
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 53.88,
+     "base_price": 0.19
+    }
+   ]
+  },
+  {
+   "offer_name": "Offre HEURES PLEINES / HEURES CREUSES (MU4) - Compteurs LINKY communicants",
+   "offer_type": "SEASONAL",
+   "valid_from": "2026-08-01",
+   "offer_url": "https://www.llum.fr/hubfs/grille-tarifaire-particulier_LLUM_-_PART_AOUT_2026_combine.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 15.86,
+     "hc_price_summer": 0.12437,
+     "hp_price_summer": 0.16594,
+     "hc_price_winter": 0.15677,
+     "hp_price_winter": 0.23254
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.88,
+     "hc_price_summer": 0.12437,
+     "hp_price_summer": 0.16594,
+     "hc_price_winter": 0.15677,
+     "hp_price_winter": 0.23254
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.76,
+     "hc_price_summer": 0.12437,
+     "hp_price_summer": 0.16594,
+     "hc_price_winter": 0.15677,
+     "hp_price_winter": 0.23254
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.4,
+     "hc_price_summer": 0.12437,
+     "hp_price_summer": 0.16594,
+     "hc_price_winter": 0.15677,
+     "hp_price_winter": 0.23254
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 31.14,
+     "hc_price_summer": 0.12437,
+     "hp_price_summer": 0.16594,
+     "hc_price_winter": 0.15677,
+     "hp_price_winter": 0.23254
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 39.14,
+     "hc_price_summer": 0.12437,
+     "hp_price_summer": 0.16594,
+     "hc_price_winter": 0.15677,
+     "hp_price_winter": 0.23254
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 47.67,
+     "hc_price_summer": 0.12437,
+     "hp_price_summer": 0.16594,
+     "hc_price_winter": 0.15677,
+     "hp_price_winter": 0.23254
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 56.28,
+     "hc_price_summer": 0.12437,
+     "hp_price_summer": 0.16594,
+     "hc_price_winter": 0.15677,
+     "hp_price_winter": 0.23254
+    }
+   ]
+  },
+  {
+   "offer_name": "Offre HEURES PLEINES / HEURES CREUSES - Compteurs électroniques et non-communicants",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-08-01",
+   "offer_url": "https://www.llum.fr/hubfs/grille-tarifaire-particulier_LLUM_-_PART_AOUT_2026_combine.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 15.86,
+     "hc_price": 0.15401,
+     "hp_price": 0.2071
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.88,
+     "hc_price": 0.15401,
+     "hp_price": 0.2071
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.76,
+     "hc_price": 0.15401,
+     "hp_price": 0.2071
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 28.55,
+     "hc_price": 0.15401,
+     "hp_price": 0.2071
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 33.35,
+     "hc_price": 0.15401,
+     "hp_price": 0.2071
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 42.94,
+     "hc_price": 0.15401,
+     "hp_price": 0.2071
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 52.53,
+     "hc_price": 0.15401,
+     "hp_price": 0.2071
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 62.12,
+     "hc_price": 0.15401,
+     "hp_price": 0.2071
+    }
+   ]
+  },
+  {
+   "offer_name": "Électricité particuliers",
+   "offer_type": "BASE",
+   "valid_from": "2026-10-01",
+   "offer_url": "https://www.llum.fr/hubfs/grille-tarifaire-particulier_LLUM_-_PART_AOUT_2026_combine.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 12.13,
+     "base_price": 0.19
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 15.86,
+     "base_price": 0.19
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.88,
+     "base_price": 0.19
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.76,
+     "base_price": 0.19
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.4,
+     "base_price": 0.19
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 31.14,
+     "base_price": 0.19
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 39.14,
+     "base_price": 0.19
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 46.47,
+     "base_price": 0.19
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 53.88,
+     "base_price": 0.19
+    }
+   ]
+  },
+  {
+   "offer_name": "Électricité particuliers",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-10-01",
+   "offer_url": "https://www.llum.fr/hubfs/grille-tarifaire-particulier_LLUM_-_PART_AOUT_2026_combine.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 15.86,
+     "hc_price": 0.154,
+     "hp_price": 0.2071
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.88,
+     "hc_price": 0.154,
+     "hp_price": 0.2071
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.76,
+     "hc_price": 0.154,
+     "hp_price": 0.2071
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.55,
+     "hc_price": 0.154,
+     "hp_price": 0.2071
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 33.35,
+     "hc_price": 0.154,
+     "hp_price": 0.2071
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 42.94,
+     "hc_price": 0.154,
+     "hp_price": 0.2071
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 52.53,
+     "hc_price": 0.154,
+     "hp_price": 0.2071
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 62.12,
+     "hc_price": 0.154,
+     "hp_price": 0.2071
+    }
+   ]
+  }
+ ]
+}

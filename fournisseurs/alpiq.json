@@ -1,0 +1,3174 @@
+{
+ "provider_name": "ALPIQ",
+ "data_source": "Amorçage depuis le catalogue communautaire public de MyElectricalData (myelectricaldata.fr)",
+ "extraction_date": "2026-12-08",
+ "offers": [
+  {
+   "offer_name": "Électricité Eco",
+   "offer_type": "BASE",
+   "valid_from": "2026-02-01",
+   "valid_until": "2026-08-31",
+   "offer_url": "https://particuliers.alpiq.fr/grille-tarifaire/particuliers/PRIX_ECO_05.pdf",
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 12.03,
+     "base_price": 0.1625
+    },
+    {
+     "power_kva": 4,
+     "subscription_price": 13.24,
+     "base_price": 0.1625
+    },
+    {
+     "power_kva": 5,
+     "subscription_price": 14.44,
+     "base_price": 0.1625
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 15.65,
+     "base_price": 0.1625
+    },
+    {
+     "power_kva": 7,
+     "subscription_price": 16.96,
+     "base_price": 0.1615
+    },
+    {
+     "power_kva": 8,
+     "subscription_price": 18.26,
+     "base_price": 0.1615
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.56,
+     "base_price": 0.1615
+    },
+    {
+     "power_kva": 10,
+     "subscription_price": 20.81,
+     "base_price": 0.1615
+    },
+    {
+     "power_kva": 11,
+     "subscription_price": 22.07,
+     "base_price": 0.1615
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.32,
+     "base_price": 0.1615
+    },
+    {
+     "power_kva": 13,
+     "subscription_price": 24.49,
+     "base_price": 0.1615
+    },
+    {
+     "power_kva": 14,
+     "subscription_price": 25.67,
+     "base_price": 0.1615
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 26.84,
+     "base_price": 0.1615
+    },
+    {
+     "power_kva": 16,
+     "subscription_price": 28.06,
+     "base_price": 0.1615
+    },
+    {
+     "power_kva": 17,
+     "subscription_price": 29.28,
+     "base_price": 0.1615
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 30.49,
+     "base_price": 0.1615
+    },
+    {
+     "power_kva": 19,
+     "subscription_price": 31.78,
+     "base_price": 0.1615
+    },
+    {
+     "power_kva": 20,
+     "subscription_price": 33.08,
+     "base_price": 0.1615
+    },
+    {
+     "power_kva": 21,
+     "subscription_price": 34.37,
+     "base_price": 0.1615
+    },
+    {
+     "power_kva": 22,
+     "subscription_price": 35.66,
+     "base_price": 0.1615
+    },
+    {
+     "power_kva": 23,
+     "subscription_price": 36.95,
+     "base_price": 0.1615
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 38.24,
+     "base_price": 0.1615
+    },
+    {
+     "power_kva": 25,
+     "subscription_price": 39.43,
+     "base_price": 0.1615
+    },
+    {
+     "power_kva": 26,
+     "subscription_price": 40.62,
+     "base_price": 0.1615
+    },
+    {
+     "power_kva": 27,
+     "subscription_price": 41.8,
+     "base_price": 0.1615
+    },
+    {
+     "power_kva": 28,
+     "subscription_price": 42.99,
+     "base_price": 0.1615
+    },
+    {
+     "power_kva": 29,
+     "subscription_price": 44.18,
+     "base_price": 0.1615
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 45.37,
+     "base_price": 0.1615
+    },
+    {
+     "power_kva": 31,
+     "subscription_price": 46.56,
+     "base_price": 0.1615
+    },
+    {
+     "power_kva": 32,
+     "subscription_price": 47.76,
+     "base_price": 0.1615
+    },
+    {
+     "power_kva": 33,
+     "subscription_price": 48.95,
+     "base_price": 0.1615
+    },
+    {
+     "power_kva": 34,
+     "subscription_price": 50.15,
+     "base_price": 0.1615
+    },
+    {
+     "power_kva": 35,
+     "subscription_price": 51.35,
+     "base_price": 0.1615
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 52.54,
+     "base_price": 0.1615
+    }
+   ]
+  },
+  {
+   "offer_name": "Électricité Eco",
+   "offer_type": "BASE",
+   "valid_from": "2026-09-01",
+   "offer_url": "https://particuliers.alpiq.fr/grille-tarifaire/particuliers/PRIX_ECO_05.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 12.13,
+     "base_price": 0.16867
+    },
+    {
+     "power_kva": 4,
+     "subscription_price": 13.37,
+     "base_price": 0.16867
+    },
+    {
+     "power_kva": 5,
+     "subscription_price": 14.62,
+     "base_price": 0.16867
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 15.86,
+     "base_price": 0.16867
+    },
+    {
+     "power_kva": 7,
+     "subscription_price": 17.2,
+     "base_price": 0.16738
+    },
+    {
+     "power_kva": 8,
+     "subscription_price": 18.54,
+     "base_price": 0.16738
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.88,
+     "base_price": 0.16738
+    },
+    {
+     "power_kva": 10,
+     "subscription_price": 21.18,
+     "base_price": 0.16738
+    },
+    {
+     "power_kva": 11,
+     "subscription_price": 22.47,
+     "base_price": 0.16738
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.76,
+     "base_price": 0.16738
+    },
+    {
+     "power_kva": 13,
+     "subscription_price": 24.97,
+     "base_price": 0.16738
+    },
+    {
+     "power_kva": 14,
+     "subscription_price": 26.19,
+     "base_price": 0.16738
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.4,
+     "base_price": 0.16738
+    },
+    {
+     "power_kva": 16,
+     "subscription_price": 28.65,
+     "base_price": 0.16738
+    },
+    {
+     "power_kva": 17,
+     "subscription_price": 29.89,
+     "base_price": 0.16738
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 31.14,
+     "base_price": 0.16738
+    },
+    {
+     "power_kva": 19,
+     "subscription_price": 32.47,
+     "base_price": 0.16738
+    },
+    {
+     "power_kva": 20,
+     "subscription_price": 33.81,
+     "base_price": 0.16738
+    },
+    {
+     "power_kva": 21,
+     "subscription_price": 35.14,
+     "base_price": 0.16738
+    },
+    {
+     "power_kva": 22,
+     "subscription_price": 36.47,
+     "base_price": 0.16738
+    },
+    {
+     "power_kva": 23,
+     "subscription_price": 37.8,
+     "base_price": 0.16738
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 39.14,
+     "base_price": 0.16738
+    },
+    {
+     "power_kva": 25,
+     "subscription_price": 40.36,
+     "base_price": 0.16738
+    },
+    {
+     "power_kva": 26,
+     "subscription_price": 41.58,
+     "base_price": 0.16738
+    },
+    {
+     "power_kva": 27,
+     "subscription_price": 42.8,
+     "base_price": 0.16738
+    },
+    {
+     "power_kva": 28,
+     "subscription_price": 44.03,
+     "base_price": 0.16738
+    },
+    {
+     "power_kva": 29,
+     "subscription_price": 45.25,
+     "base_price": 0.16738
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 46.47,
+     "base_price": 0.16738
+    },
+    {
+     "power_kva": 31,
+     "subscription_price": 47.7,
+     "base_price": 0.16738
+    },
+    {
+     "power_kva": 32,
+     "subscription_price": 48.94,
+     "base_price": 0.16738
+    },
+    {
+     "power_kva": 33,
+     "subscription_price": 50.17,
+     "base_price": 0.16738
+    },
+    {
+     "power_kva": 34,
+     "subscription_price": 51.41,
+     "base_price": 0.16738
+    },
+    {
+     "power_kva": 35,
+     "subscription_price": 52.64,
+     "base_price": 0.16738
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 53.88,
+     "base_price": 0.16738
+    }
+   ]
+  },
+  {
+   "offer_name": "Électricité Eco",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-09-01",
+   "offer_url": "https://particuliers.alpiq.fr/grille-tarifaire/particuliers/PRIX_ECO_05.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 15.86,
+     "hc_price": 0.13474,
+     "hp_price": 0.18034
+    },
+    {
+     "power_kva": 7,
+     "subscription_price": 17.2,
+     "hc_price": 0.13474,
+     "hp_price": 0.18034
+    },
+    {
+     "power_kva": 8,
+     "subscription_price": 18.54,
+     "hc_price": 0.13474,
+     "hp_price": 0.18034
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.88,
+     "hc_price": 0.13474,
+     "hp_price": 0.18034
+    },
+    {
+     "power_kva": 10,
+     "subscription_price": 21.18,
+     "hc_price": 0.13474,
+     "hp_price": 0.18034
+    },
+    {
+     "power_kva": 11,
+     "subscription_price": 22.47,
+     "hc_price": 0.13474,
+     "hp_price": 0.18034
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.76,
+     "hc_price": 0.13474,
+     "hp_price": 0.18034
+    },
+    {
+     "power_kva": 13,
+     "subscription_price": 24.97,
+     "hc_price": 0.13474,
+     "hp_price": 0.18034
+    },
+    {
+     "power_kva": 14,
+     "subscription_price": 26.19,
+     "hc_price": 0.13474,
+     "hp_price": 0.18034
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.4,
+     "hc_price": 0.13474,
+     "hp_price": 0.18034
+    },
+    {
+     "power_kva": 16,
+     "subscription_price": 28.65,
+     "hc_price": 0.13474,
+     "hp_price": 0.18034
+    },
+    {
+     "power_kva": 17,
+     "subscription_price": 29.89,
+     "hc_price": 0.13474,
+     "hp_price": 0.18034
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 31.14,
+     "hc_price": 0.13474,
+     "hp_price": 0.18034
+    },
+    {
+     "power_kva": 19,
+     "subscription_price": 32.47,
+     "hc_price": 0.13474,
+     "hp_price": 0.18034
+    },
+    {
+     "power_kva": 20,
+     "subscription_price": 33.81,
+     "hc_price": 0.13474,
+     "hp_price": 0.18034
+    },
+    {
+     "power_kva": 21,
+     "subscription_price": 35.14,
+     "hc_price": 0.13474,
+     "hp_price": 0.18034
+    },
+    {
+     "power_kva": 22,
+     "subscription_price": 36.47,
+     "hc_price": 0.13474,
+     "hp_price": 0.18034
+    },
+    {
+     "power_kva": 23,
+     "subscription_price": 37.8,
+     "hc_price": 0.13474,
+     "hp_price": 0.18034
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 39.14,
+     "hc_price": 0.13474,
+     "hp_price": 0.18034
+    },
+    {
+     "power_kva": 25,
+     "subscription_price": 40.36,
+     "hc_price": 0.13474,
+     "hp_price": 0.18034
+    },
+    {
+     "power_kva": 26,
+     "subscription_price": 41.58,
+     "hc_price": 0.13474,
+     "hp_price": 0.18034
+    },
+    {
+     "power_kva": 27,
+     "subscription_price": 42.8,
+     "hc_price": 0.13474,
+     "hp_price": 0.18034
+    },
+    {
+     "power_kva": 28,
+     "subscription_price": 44.03,
+     "hc_price": 0.13474,
+     "hp_price": 0.18034
+    },
+    {
+     "power_kva": 29,
+     "subscription_price": 45.25,
+     "hc_price": 0.13474,
+     "hp_price": 0.18034
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 46.47,
+     "hc_price": 0.13474,
+     "hp_price": 0.18034
+    },
+    {
+     "power_kva": 31,
+     "subscription_price": 47.7,
+     "hc_price": 0.13474,
+     "hp_price": 0.18034
+    },
+    {
+     "power_kva": 32,
+     "subscription_price": 48.94,
+     "hc_price": 0.13474,
+     "hp_price": 0.18034
+    },
+    {
+     "power_kva": 33,
+     "subscription_price": 50.17,
+     "hc_price": 0.13474,
+     "hp_price": 0.18034
+    },
+    {
+     "power_kva": 34,
+     "subscription_price": 51.41,
+     "hc_price": 0.13474,
+     "hp_price": 0.18034
+    },
+    {
+     "power_kva": 35,
+     "subscription_price": 52.64,
+     "hc_price": 0.13474,
+     "hp_price": 0.18034
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 53.88,
+     "hc_price": 0.13474,
+     "hp_price": 0.18034
+    }
+   ]
+  },
+  {
+   "offer_name": "Électricité Horizon",
+   "offer_type": "BASE",
+   "valid_from": "2026-10-01",
+   "offer_url": "https://particuliers.alpiq.fr/grille-tarifaire/particuliers/gtr_elec_part.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 12.13,
+     "base_price": 0.19925
+    },
+    {
+     "power_kva": 4,
+     "subscription_price": 13.37,
+     "base_price": 0.19925
+    },
+    {
+     "power_kva": 5,
+     "subscription_price": 14.62,
+     "base_price": 0.19925
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 15.86,
+     "base_price": 0.19925
+    },
+    {
+     "power_kva": 7,
+     "subscription_price": 17.2,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 8,
+     "subscription_price": 18.54,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.88,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 10,
+     "subscription_price": 21.18,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 11,
+     "subscription_price": 22.47,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.76,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 13,
+     "subscription_price": 24.97,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 14,
+     "subscription_price": 26.19,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.4,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 16,
+     "subscription_price": 28.65,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 17,
+     "subscription_price": 29.89,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 31.14,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 19,
+     "subscription_price": 32.47,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 20,
+     "subscription_price": 33.81,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 21,
+     "subscription_price": 35.14,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 22,
+     "subscription_price": 36.47,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 23,
+     "subscription_price": 37.8,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 39.14,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 25,
+     "subscription_price": 40.36,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 26,
+     "subscription_price": 41.58,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 27,
+     "subscription_price": 42.8,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 28,
+     "subscription_price": 44.03,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 29,
+     "subscription_price": 45.25,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 46.47,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 31,
+     "subscription_price": 47.7,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 32,
+     "subscription_price": 48.94,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 33,
+     "subscription_price": 50.17,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 34,
+     "subscription_price": 51.41,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 35,
+     "subscription_price": 52.64,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 53.88,
+     "base_price": 0.1977
+    }
+   ]
+  },
+  {
+   "offer_name": "Électricité Horizon",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-10-01",
+   "offer_url": "https://particuliers.alpiq.fr/grille-tarifaire/particuliers/gtr_elec_part.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 15.86,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 7,
+     "subscription_price": 17.2,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 8,
+     "subscription_price": 18.54,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.88,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 10,
+     "subscription_price": 21.18,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 11,
+     "subscription_price": 22.47,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.76,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 13,
+     "subscription_price": 24.97,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 14,
+     "subscription_price": 26.19,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.4,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 16,
+     "subscription_price": 28.65,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 17,
+     "subscription_price": 29.89,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 31.14,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 19,
+     "subscription_price": 32.47,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 20,
+     "subscription_price": 33.81,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 21,
+     "subscription_price": 35.14,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 22,
+     "subscription_price": 36.47,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 23,
+     "subscription_price": 37.8,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 39.14,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 25,
+     "subscription_price": 40.36,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 26,
+     "subscription_price": 41.58,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 27,
+     "subscription_price": 42.8,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 28,
+     "subscription_price": 44.03,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 29,
+     "subscription_price": 45.25,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 46.47,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 31,
+     "subscription_price": 47.7,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 32,
+     "subscription_price": 48.94,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 33,
+     "subscription_price": 50.17,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 34,
+     "subscription_price": 51.41,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 35,
+     "subscription_price": 52.64,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 53.88,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    }
+   ]
+  },
+  {
+   "offer_name": "Électricité Référence",
+   "offer_type": "BASE",
+   "valid_from": "2026-02-01",
+   "valid_until": "2026-07-31",
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 12.03,
+     "base_price": 0.1877
+    },
+    {
+     "power_kva": 4,
+     "subscription_price": 13.24,
+     "base_price": 0.1877
+    },
+    {
+     "power_kva": 5,
+     "subscription_price": 14.44,
+     "base_price": 0.1877
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 15.65,
+     "base_price": 0.1877
+    },
+    {
+     "power_kva": 7,
+     "subscription_price": 16.96,
+     "base_price": 0.18643
+    },
+    {
+     "power_kva": 8,
+     "subscription_price": 18.26,
+     "base_price": 0.18643
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.56,
+     "base_price": 0.18643
+    },
+    {
+     "power_kva": 10,
+     "subscription_price": 20.81,
+     "base_price": 0.18643
+    },
+    {
+     "power_kva": 11,
+     "subscription_price": 22.07,
+     "base_price": 0.18643
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.32,
+     "base_price": 0.18643
+    },
+    {
+     "power_kva": 13,
+     "subscription_price": 24.49,
+     "base_price": 0.18643
+    },
+    {
+     "power_kva": 14,
+     "subscription_price": 25.67,
+     "base_price": 0.18643
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 26.84,
+     "base_price": 0.18643
+    },
+    {
+     "power_kva": 16,
+     "subscription_price": 28.06,
+     "base_price": 0.18643
+    },
+    {
+     "power_kva": 17,
+     "subscription_price": 29.28,
+     "base_price": 0.18643
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 30.49,
+     "base_price": 0.18643
+    },
+    {
+     "power_kva": 19,
+     "subscription_price": 31.78,
+     "base_price": 0.18643
+    },
+    {
+     "power_kva": 20,
+     "subscription_price": 33.08,
+     "base_price": 0.18643
+    },
+    {
+     "power_kva": 21,
+     "subscription_price": 34.37,
+     "base_price": 0.18643
+    },
+    {
+     "power_kva": 22,
+     "subscription_price": 35.66,
+     "base_price": 0.18643
+    },
+    {
+     "power_kva": 23,
+     "subscription_price": 36.95,
+     "base_price": 0.18643
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 38.24,
+     "base_price": 0.18643
+    },
+    {
+     "power_kva": 25,
+     "subscription_price": 39.43,
+     "base_price": 0.18643
+    },
+    {
+     "power_kva": 26,
+     "subscription_price": 40.62,
+     "base_price": 0.18643
+    },
+    {
+     "power_kva": 27,
+     "subscription_price": 41.8,
+     "base_price": 0.18643
+    },
+    {
+     "power_kva": 28,
+     "subscription_price": 42.99,
+     "base_price": 0.18643
+    },
+    {
+     "power_kva": 29,
+     "subscription_price": 44.18,
+     "base_price": 0.18643
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 45.37,
+     "base_price": 0.18643
+    },
+    {
+     "power_kva": 31,
+     "subscription_price": 46.56,
+     "base_price": 0.18643
+    },
+    {
+     "power_kva": 32,
+     "subscription_price": 47.76,
+     "base_price": 0.18643
+    },
+    {
+     "power_kva": 33,
+     "subscription_price": 48.95,
+     "base_price": 0.18643
+    },
+    {
+     "power_kva": 34,
+     "subscription_price": 50.15,
+     "base_price": 0.18643
+    },
+    {
+     "power_kva": 35,
+     "subscription_price": 51.35,
+     "base_price": 0.18643
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 52.54,
+     "base_price": 0.18643
+    }
+   ]
+  },
+  {
+   "offer_name": "Électricité Référence",
+   "offer_type": "BASE",
+   "valid_from": "2026-11-01",
+   "offer_url": "https://particuliers.alpiq.fr/grille-tarifaire/particuliers/PRIX_REFERENCE_01.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 12.13,
+     "base_price": 0.19353
+    },
+    {
+     "power_kva": 4,
+     "subscription_price": 13.37,
+     "base_price": 0.19353
+    },
+    {
+     "power_kva": 5,
+     "subscription_price": 14.62,
+     "base_price": 0.19353
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 15.86,
+     "base_price": 0.19353
+    },
+    {
+     "power_kva": 7,
+     "subscription_price": 17.2,
+     "base_price": 0.19203
+    },
+    {
+     "power_kva": 8,
+     "subscription_price": 18.54,
+     "base_price": 0.19203
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.88,
+     "base_price": 0.19203
+    },
+    {
+     "power_kva": 10,
+     "subscription_price": 21.18,
+     "base_price": 0.19203
+    },
+    {
+     "power_kva": 11,
+     "subscription_price": 22.47,
+     "base_price": 0.19203
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.76,
+     "base_price": 0.19203
+    },
+    {
+     "power_kva": 13,
+     "subscription_price": 24.97,
+     "base_price": 0.19203
+    },
+    {
+     "power_kva": 14,
+     "subscription_price": 26.19,
+     "base_price": 0.19203
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.4,
+     "base_price": 0.19203
+    },
+    {
+     "power_kva": 16,
+     "subscription_price": 28.65,
+     "base_price": 0.19203
+    },
+    {
+     "power_kva": 17,
+     "subscription_price": 29.89,
+     "base_price": 0.19203
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 31.14,
+     "base_price": 0.19203
+    },
+    {
+     "power_kva": 19,
+     "subscription_price": 32.47,
+     "base_price": 0.19203
+    },
+    {
+     "power_kva": 20,
+     "subscription_price": 33.81,
+     "base_price": 0.19203
+    },
+    {
+     "power_kva": 21,
+     "subscription_price": 35.14,
+     "base_price": 0.19203
+    },
+    {
+     "power_kva": 22,
+     "subscription_price": 36.47,
+     "base_price": 0.19203
+    },
+    {
+     "power_kva": 23,
+     "subscription_price": 37.8,
+     "base_price": 0.19203
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 39.14,
+     "base_price": 0.19203
+    },
+    {
+     "power_kva": 25,
+     "subscription_price": 40.36,
+     "base_price": 0.19203
+    },
+    {
+     "power_kva": 26,
+     "subscription_price": 41.58,
+     "base_price": 0.19203
+    },
+    {
+     "power_kva": 27,
+     "subscription_price": 42.8,
+     "base_price": 0.19203
+    },
+    {
+     "power_kva": 28,
+     "subscription_price": 44.03,
+     "base_price": 0.19203
+    },
+    {
+     "power_kva": 29,
+     "subscription_price": 45.25,
+     "base_price": 0.19203
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 46.47,
+     "base_price": 0.19203
+    },
+    {
+     "power_kva": 31,
+     "subscription_price": 47.7,
+     "base_price": 0.19203
+    },
+    {
+     "power_kva": 32,
+     "subscription_price": 48.94,
+     "base_price": 0.19203
+    },
+    {
+     "power_kva": 33,
+     "subscription_price": 50.17,
+     "base_price": 0.19203
+    },
+    {
+     "power_kva": 34,
+     "subscription_price": 51.41,
+     "base_price": 0.19203
+    },
+    {
+     "power_kva": 35,
+     "subscription_price": 52.64,
+     "base_price": 0.19203
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 53.88,
+     "base_price": 0.19203
+    }
+   ]
+  },
+  {
+   "offer_name": "Électricité Référence",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-02-01",
+   "valid_until": "2026-10-31",
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 15.65,
+     "hc_price": 0.15303,
+     "hp_price": 0.19968
+    },
+    {
+     "power_kva": 7,
+     "subscription_price": 16.96,
+     "hc_price": 0.15303,
+     "hp_price": 0.19968
+    },
+    {
+     "power_kva": 8,
+     "subscription_price": 18.26,
+     "hc_price": 0.15303,
+     "hp_price": 0.19968
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.56,
+     "hc_price": 0.15303,
+     "hp_price": 0.19968
+    },
+    {
+     "power_kva": 10,
+     "subscription_price": 20.81,
+     "hc_price": 0.15303,
+     "hp_price": 0.19968
+    },
+    {
+     "power_kva": 11,
+     "subscription_price": 22.07,
+     "hc_price": 0.15303,
+     "hp_price": 0.19968
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.32,
+     "hc_price": 0.15303,
+     "hp_price": 0.19968
+    },
+    {
+     "power_kva": 13,
+     "subscription_price": 24.49,
+     "hc_price": 0.15303,
+     "hp_price": 0.19968
+    },
+    {
+     "power_kva": 14,
+     "subscription_price": 25.67,
+     "hc_price": 0.15303,
+     "hp_price": 0.19968
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 26.84,
+     "hc_price": 0.15303,
+     "hp_price": 0.19968
+    },
+    {
+     "power_kva": 16,
+     "subscription_price": 28.06,
+     "hc_price": 0.15303,
+     "hp_price": 0.19968
+    },
+    {
+     "power_kva": 17,
+     "subscription_price": 29.28,
+     "hc_price": 0.15303,
+     "hp_price": 0.19968
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 30.49,
+     "hc_price": 0.15303,
+     "hp_price": 0.19968
+    },
+    {
+     "power_kva": 19,
+     "subscription_price": 31.78,
+     "hc_price": 0.15303,
+     "hp_price": 0.19968
+    },
+    {
+     "power_kva": 20,
+     "subscription_price": 33.08,
+     "hc_price": 0.15303,
+     "hp_price": 0.19968
+    },
+    {
+     "power_kva": 21,
+     "subscription_price": 34.37,
+     "hc_price": 0.15303,
+     "hp_price": 0.19968
+    },
+    {
+     "power_kva": 22,
+     "subscription_price": 35.66,
+     "hc_price": 0.15303,
+     "hp_price": 0.19968
+    },
+    {
+     "power_kva": 23,
+     "subscription_price": 36.95,
+     "hc_price": 0.15303,
+     "hp_price": 0.19968
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 38.24,
+     "hc_price": 0.15303,
+     "hp_price": 0.19968
+    },
+    {
+     "power_kva": 25,
+     "subscription_price": 39.43,
+     "hc_price": 0.15303,
+     "hp_price": 0.19968
+    },
+    {
+     "power_kva": 26,
+     "subscription_price": 40.62,
+     "hc_price": 0.15303,
+     "hp_price": 0.19968
+    },
+    {
+     "power_kva": 27,
+     "subscription_price": 41.8,
+     "hc_price": 0.15303,
+     "hp_price": 0.19968
+    },
+    {
+     "power_kva": 28,
+     "subscription_price": 42.99,
+     "hc_price": 0.15303,
+     "hp_price": 0.19968
+    },
+    {
+     "power_kva": 29,
+     "subscription_price": 44.18,
+     "hc_price": 0.15303,
+     "hp_price": 0.19968
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 45.37,
+     "hc_price": 0.15303,
+     "hp_price": 0.19968
+    },
+    {
+     "power_kva": 31,
+     "subscription_price": 46.56,
+     "hc_price": 0.15303,
+     "hp_price": 0.19968
+    },
+    {
+     "power_kva": 32,
+     "subscription_price": 47.76,
+     "hc_price": 0.15303,
+     "hp_price": 0.19968
+    },
+    {
+     "power_kva": 33,
+     "subscription_price": 48.95,
+     "hc_price": 0.15303,
+     "hp_price": 0.19968
+    },
+    {
+     "power_kva": 34,
+     "subscription_price": 50.15,
+     "hc_price": 0.15303,
+     "hp_price": 0.19968
+    },
+    {
+     "power_kva": 35,
+     "subscription_price": 51.35,
+     "hc_price": 0.15303,
+     "hp_price": 0.19968
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 52.54,
+     "hc_price": 0.15303,
+     "hp_price": 0.19968
+    }
+   ]
+  },
+  {
+   "offer_name": "Électricité Référence",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-11-01",
+   "offer_url": "https://particuliers.alpiq.fr/grille-tarifaire/particuliers/PRIX_REFERENCE_01.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 15.86,
+     "hc_price": 0.15402,
+     "hp_price": 0.20713
+    },
+    {
+     "power_kva": 7,
+     "subscription_price": 17.2,
+     "hc_price": 0.15402,
+     "hp_price": 0.20713
+    },
+    {
+     "power_kva": 8,
+     "subscription_price": 18.54,
+     "hc_price": 0.15402,
+     "hp_price": 0.20713
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.88,
+     "hc_price": 0.15402,
+     "hp_price": 0.20713
+    },
+    {
+     "power_kva": 10,
+     "subscription_price": 21.18,
+     "hc_price": 0.15402,
+     "hp_price": 0.20713
+    },
+    {
+     "power_kva": 11,
+     "subscription_price": 22.47,
+     "hc_price": 0.15402,
+     "hp_price": 0.20713
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.76,
+     "hc_price": 0.15402,
+     "hp_price": 0.20713
+    },
+    {
+     "power_kva": 13,
+     "subscription_price": 24.97,
+     "hc_price": 0.15402,
+     "hp_price": 0.20713
+    },
+    {
+     "power_kva": 14,
+     "subscription_price": 26.19,
+     "hc_price": 0.15402,
+     "hp_price": 0.20713
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.4,
+     "hc_price": 0.15402,
+     "hp_price": 0.20713
+    },
+    {
+     "power_kva": 16,
+     "subscription_price": 28.65,
+     "hc_price": 0.15402,
+     "hp_price": 0.20713
+    },
+    {
+     "power_kva": 17,
+     "subscription_price": 29.89,
+     "hc_price": 0.15402,
+     "hp_price": 0.20713
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 31.14,
+     "hc_price": 0.15402,
+     "hp_price": 0.20713
+    },
+    {
+     "power_kva": 19,
+     "subscription_price": 32.47,
+     "hc_price": 0.15402,
+     "hp_price": 0.20713
+    },
+    {
+     "power_kva": 20,
+     "subscription_price": 33.81,
+     "hc_price": 0.15402,
+     "hp_price": 0.20713
+    },
+    {
+     "power_kva": 21,
+     "subscription_price": 35.14,
+     "hc_price": 0.15402,
+     "hp_price": 0.20713
+    },
+    {
+     "power_kva": 22,
+     "subscription_price": 36.47,
+     "hc_price": 0.15402,
+     "hp_price": 0.20713
+    },
+    {
+     "power_kva": 23,
+     "subscription_price": 37.8,
+     "hc_price": 0.15402,
+     "hp_price": 0.20713
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 39.14,
+     "hc_price": 0.15402,
+     "hp_price": 0.20713
+    },
+    {
+     "power_kva": 25,
+     "subscription_price": 40.36,
+     "hc_price": 0.15402,
+     "hp_price": 0.20713
+    },
+    {
+     "power_kva": 26,
+     "subscription_price": 41.58,
+     "hc_price": 0.15402,
+     "hp_price": 0.20713
+    },
+    {
+     "power_kva": 27,
+     "subscription_price": 42.8,
+     "hc_price": 0.15402,
+     "hp_price": 0.20713
+    },
+    {
+     "power_kva": 28,
+     "subscription_price": 44.03,
+     "hc_price": 0.15402,
+     "hp_price": 0.20713
+    },
+    {
+     "power_kva": 29,
+     "subscription_price": 45.25,
+     "hc_price": 0.15402,
+     "hp_price": 0.20713
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 46.47,
+     "hc_price": 0.15402,
+     "hp_price": 0.20713
+    },
+    {
+     "power_kva": 31,
+     "subscription_price": 47.7,
+     "hc_price": 0.15402,
+     "hp_price": 0.20713
+    },
+    {
+     "power_kva": 32,
+     "subscription_price": 48.94,
+     "hc_price": 0.15402,
+     "hp_price": 0.20713
+    },
+    {
+     "power_kva": 33,
+     "subscription_price": 50.17,
+     "hc_price": 0.15402,
+     "hp_price": 0.20713
+    },
+    {
+     "power_kva": 34,
+     "subscription_price": 51.41,
+     "hc_price": 0.15402,
+     "hp_price": 0.20713
+    },
+    {
+     "power_kva": 35,
+     "subscription_price": 52.64,
+     "hc_price": 0.15402,
+     "hp_price": 0.20713
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 53.88,
+     "hc_price": 0.15402,
+     "hp_price": 0.20713
+    }
+   ]
+  },
+  {
+   "offer_name": "Électricité Stable",
+   "offer_type": "BASE",
+   "valid_from": "2026-02-01",
+   "valid_until": "2026-07-31",
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 12.03,
+     "base_price": 0.17828
+    },
+    {
+     "power_kva": 4,
+     "subscription_price": 13.24,
+     "base_price": 0.17828
+    },
+    {
+     "power_kva": 5,
+     "subscription_price": 14.44,
+     "base_price": 0.17828
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 15.65,
+     "base_price": 0.17828
+    },
+    {
+     "power_kva": 7,
+     "subscription_price": 16.96,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 8,
+     "subscription_price": 18.26,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.56,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 10,
+     "subscription_price": 20.81,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 11,
+     "subscription_price": 22.07,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.32,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 13,
+     "subscription_price": 24.49,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 14,
+     "subscription_price": 25.67,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 26.84,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 16,
+     "subscription_price": 28.06,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 17,
+     "subscription_price": 29.28,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 30.49,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 19,
+     "subscription_price": 31.78,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 20,
+     "subscription_price": 33.08,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 21,
+     "subscription_price": 34.37,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 22,
+     "subscription_price": 35.66,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 23,
+     "subscription_price": 36.95,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 38.24,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 25,
+     "subscription_price": 39.43,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 26,
+     "subscription_price": 40.62,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 27,
+     "subscription_price": 41.8,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 28,
+     "subscription_price": 42.99,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 29,
+     "subscription_price": 44.18,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 45.37,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 31,
+     "subscription_price": 46.56,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 32,
+     "subscription_price": 47.76,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 33,
+     "subscription_price": 48.95,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 34,
+     "subscription_price": 50.15,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 35,
+     "subscription_price": 51.35,
+     "base_price": 0.1771
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 52.54,
+     "base_price": 0.1771
+    }
+   ]
+  },
+  {
+   "offer_name": "Électricité Stable",
+   "offer_type": "BASE",
+   "valid_from": "2026-09-01",
+   "offer_url": "https://particuliers.alpiq.fr/grille-tarifaire/particuliers/PRIX_STABLE_18.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 12.13,
+     "base_price": 0.16811
+    },
+    {
+     "power_kva": 4,
+     "subscription_price": 13.37,
+     "base_price": 0.16811
+    },
+    {
+     "power_kva": 5,
+     "subscription_price": 14.62,
+     "base_price": 0.16811
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 15.86,
+     "base_price": 0.16811
+    },
+    {
+     "power_kva": 7,
+     "subscription_price": 17.2,
+     "base_price": 0.16787
+    },
+    {
+     "power_kva": 8,
+     "subscription_price": 18.54,
+     "base_price": 0.16787
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.88,
+     "base_price": 0.16787
+    },
+    {
+     "power_kva": 10,
+     "subscription_price": 21.18,
+     "base_price": 0.16787
+    },
+    {
+     "power_kva": 11,
+     "subscription_price": 22.47,
+     "base_price": 0.16787
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.76,
+     "base_price": 0.16787
+    },
+    {
+     "power_kva": 13,
+     "subscription_price": 24.97,
+     "base_price": 0.16787
+    },
+    {
+     "power_kva": 14,
+     "subscription_price": 26.19,
+     "base_price": 0.16787
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.4,
+     "base_price": 0.16787
+    },
+    {
+     "power_kva": 16,
+     "subscription_price": 28.65,
+     "base_price": 0.16787
+    },
+    {
+     "power_kva": 17,
+     "subscription_price": 29.89,
+     "base_price": 0.16787
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 31.14,
+     "base_price": 0.16787
+    },
+    {
+     "power_kva": 19,
+     "subscription_price": 32.47,
+     "base_price": 0.16787
+    },
+    {
+     "power_kva": 20,
+     "subscription_price": 33.81,
+     "base_price": 0.16787
+    },
+    {
+     "power_kva": 21,
+     "subscription_price": 35.14,
+     "base_price": 0.16787
+    },
+    {
+     "power_kva": 22,
+     "subscription_price": 36.47,
+     "base_price": 0.16787
+    },
+    {
+     "power_kva": 23,
+     "subscription_price": 37.8,
+     "base_price": 0.16787
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 39.14,
+     "base_price": 0.16787
+    },
+    {
+     "power_kva": 25,
+     "subscription_price": 40.36,
+     "base_price": 0.16787
+    },
+    {
+     "power_kva": 26,
+     "subscription_price": 41.58,
+     "base_price": 0.16787
+    },
+    {
+     "power_kva": 27,
+     "subscription_price": 42.8,
+     "base_price": 0.16787
+    },
+    {
+     "power_kva": 28,
+     "subscription_price": 44.03,
+     "base_price": 0.16787
+    },
+    {
+     "power_kva": 29,
+     "subscription_price": 45.25,
+     "base_price": 0.16787
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 46.47,
+     "base_price": 0.16787
+    },
+    {
+     "power_kva": 31,
+     "subscription_price": 47.7,
+     "base_price": 0.16787
+    },
+    {
+     "power_kva": 32,
+     "subscription_price": 48.94,
+     "base_price": 0.16787
+    },
+    {
+     "power_kva": 33,
+     "subscription_price": 50.17,
+     "base_price": 0.16787
+    },
+    {
+     "power_kva": 34,
+     "subscription_price": 51.41,
+     "base_price": 0.16787
+    },
+    {
+     "power_kva": 35,
+     "subscription_price": 52.64,
+     "base_price": 0.16787
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 53.88,
+     "base_price": 0.16787
+    }
+   ]
+  },
+  {
+   "offer_name": "Électricité Stable",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-02-01",
+   "valid_until": "2026-07-31",
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 15.65,
+     "hc_price": 0.14578,
+     "hp_price": 0.18952
+    },
+    {
+     "power_kva": 7,
+     "subscription_price": 16.96,
+     "hc_price": 0.14578,
+     "hp_price": 0.18952
+    },
+    {
+     "power_kva": 8,
+     "subscription_price": 18.26,
+     "hc_price": 0.14578,
+     "hp_price": 0.18952
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.56,
+     "hc_price": 0.14578,
+     "hp_price": 0.18952
+    },
+    {
+     "power_kva": 10,
+     "subscription_price": 20.81,
+     "hc_price": 0.14578,
+     "hp_price": 0.18952
+    },
+    {
+     "power_kva": 11,
+     "subscription_price": 22.07,
+     "hc_price": 0.14578,
+     "hp_price": 0.18952
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.32,
+     "hc_price": 0.14578,
+     "hp_price": 0.18952
+    },
+    {
+     "power_kva": 13,
+     "subscription_price": 24.49,
+     "hc_price": 0.14578,
+     "hp_price": 0.18952
+    },
+    {
+     "power_kva": 14,
+     "subscription_price": 25.67,
+     "hc_price": 0.14578,
+     "hp_price": 0.18952
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 26.84,
+     "hc_price": 0.14578,
+     "hp_price": 0.18952
+    },
+    {
+     "power_kva": 16,
+     "subscription_price": 28.06,
+     "hc_price": 0.14578,
+     "hp_price": 0.18952
+    },
+    {
+     "power_kva": 17,
+     "subscription_price": 29.28,
+     "hc_price": 0.14578,
+     "hp_price": 0.18952
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 30.49,
+     "hc_price": 0.14578,
+     "hp_price": 0.18952
+    },
+    {
+     "power_kva": 19,
+     "subscription_price": 31.78,
+     "hc_price": 0.14578,
+     "hp_price": 0.18952
+    },
+    {
+     "power_kva": 20,
+     "subscription_price": 33.08,
+     "hc_price": 0.14578,
+     "hp_price": 0.18952
+    },
+    {
+     "power_kva": 21,
+     "subscription_price": 34.37,
+     "hc_price": 0.14577,
+     "hp_price": 0.18952
+    },
+    {
+     "power_kva": 22,
+     "subscription_price": 35.66,
+     "hc_price": 0.14577,
+     "hp_price": 0.18952
+    },
+    {
+     "power_kva": 23,
+     "subscription_price": 36.95,
+     "hc_price": 0.14577,
+     "hp_price": 0.18952
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 38.24,
+     "hc_price": 0.14577,
+     "hp_price": 0.18952
+    },
+    {
+     "power_kva": 25,
+     "subscription_price": 39.43,
+     "hc_price": 0.14577,
+     "hp_price": 0.18952
+    },
+    {
+     "power_kva": 26,
+     "subscription_price": 40.62,
+     "hc_price": 0.14577,
+     "hp_price": 0.18952
+    },
+    {
+     "power_kva": 27,
+     "subscription_price": 41.8,
+     "hc_price": 0.14577,
+     "hp_price": 0.18952
+    },
+    {
+     "power_kva": 28,
+     "subscription_price": 42.99,
+     "hc_price": 0.14577,
+     "hp_price": 0.18952
+    },
+    {
+     "power_kva": 29,
+     "subscription_price": 44.18,
+     "hc_price": 0.14577,
+     "hp_price": 0.18952
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 45.37,
+     "hc_price": 0.14577,
+     "hp_price": 0.18952
+    },
+    {
+     "power_kva": 31,
+     "subscription_price": 46.56,
+     "hc_price": 0.14577,
+     "hp_price": 0.18952
+    },
+    {
+     "power_kva": 32,
+     "subscription_price": 47.76,
+     "hc_price": 0.14577,
+     "hp_price": 0.18952
+    },
+    {
+     "power_kva": 33,
+     "subscription_price": 48.95,
+     "hc_price": 0.14577,
+     "hp_price": 0.18952
+    },
+    {
+     "power_kva": 34,
+     "subscription_price": 50.15,
+     "hc_price": 0.14577,
+     "hp_price": 0.18952
+    },
+    {
+     "power_kva": 35,
+     "subscription_price": 51.35,
+     "hc_price": 0.14577,
+     "hp_price": 0.18952
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 52.54,
+     "hc_price": 0.14577,
+     "hp_price": 0.18952
+    }
+   ]
+  },
+  {
+   "offer_name": "Électricité Stable",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-09-01",
+   "offer_url": "https://particuliers.alpiq.fr/grille-tarifaire/particuliers/PRIX_STABLE_18.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 15.86,
+     "hc_price": 0.1382,
+     "hp_price": 0.17987
+    },
+    {
+     "power_kva": 7,
+     "subscription_price": 17.2,
+     "hc_price": 0.1382,
+     "hp_price": 0.17987
+    },
+    {
+     "power_kva": 8,
+     "subscription_price": 18.54,
+     "hc_price": 0.1382,
+     "hp_price": 0.17987
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.88,
+     "hc_price": 0.1382,
+     "hp_price": 0.17987
+    },
+    {
+     "power_kva": 10,
+     "subscription_price": 21.18,
+     "hc_price": 0.1382,
+     "hp_price": 0.17987
+    },
+    {
+     "power_kva": 11,
+     "subscription_price": 22.47,
+     "hc_price": 0.1382,
+     "hp_price": 0.17987
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.76,
+     "hc_price": 0.1382,
+     "hp_price": 0.17987
+    },
+    {
+     "power_kva": 13,
+     "subscription_price": 24.97,
+     "hc_price": 0.1382,
+     "hp_price": 0.17987
+    },
+    {
+     "power_kva": 14,
+     "subscription_price": 26.19,
+     "hc_price": 0.1382,
+     "hp_price": 0.17987
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.4,
+     "hc_price": 0.1382,
+     "hp_price": 0.17987
+    },
+    {
+     "power_kva": 16,
+     "subscription_price": 28.65,
+     "hc_price": 0.1382,
+     "hp_price": 0.17987
+    },
+    {
+     "power_kva": 17,
+     "subscription_price": 29.89,
+     "hc_price": 0.1382,
+     "hp_price": 0.17987
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 31.14,
+     "hc_price": 0.1382,
+     "hp_price": 0.17987
+    },
+    {
+     "power_kva": 19,
+     "subscription_price": 32.47,
+     "hc_price": 0.1382,
+     "hp_price": 0.17987
+    },
+    {
+     "power_kva": 20,
+     "subscription_price": 33.81,
+     "hc_price": 0.1382,
+     "hp_price": 0.17987
+    },
+    {
+     "power_kva": 21,
+     "subscription_price": 35.14,
+     "hc_price": 0.1382,
+     "hp_price": 0.17987
+    },
+    {
+     "power_kva": 22,
+     "subscription_price": 36.47,
+     "hc_price": 0.1382,
+     "hp_price": 0.17987
+    },
+    {
+     "power_kva": 23,
+     "subscription_price": 37.8,
+     "hc_price": 0.1382,
+     "hp_price": 0.17987
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 39.14,
+     "hc_price": 0.1382,
+     "hp_price": 0.17987
+    },
+    {
+     "power_kva": 25,
+     "subscription_price": 40.36,
+     "hc_price": 0.1382,
+     "hp_price": 0.17987
+    },
+    {
+     "power_kva": 26,
+     "subscription_price": 41.58,
+     "hc_price": 0.1382,
+     "hp_price": 0.17987
+    },
+    {
+     "power_kva": 27,
+     "subscription_price": 42.8,
+     "hc_price": 0.1382,
+     "hp_price": 0.17987
+    },
+    {
+     "power_kva": 28,
+     "subscription_price": 44.03,
+     "hc_price": 0.1382,
+     "hp_price": 0.17987
+    },
+    {
+     "power_kva": 29,
+     "subscription_price": 45.25,
+     "hc_price": 0.1382,
+     "hp_price": 0.17987
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 46.47,
+     "hc_price": 0.1382,
+     "hp_price": 0.17987
+    },
+    {
+     "power_kva": 31,
+     "subscription_price": 47.7,
+     "hc_price": 0.1382,
+     "hp_price": 0.17987
+    },
+    {
+     "power_kva": 32,
+     "subscription_price": 48.94,
+     "hc_price": 0.1382,
+     "hp_price": 0.17987
+    },
+    {
+     "power_kva": 33,
+     "subscription_price": 50.17,
+     "hc_price": 0.1382,
+     "hp_price": 0.17987
+    },
+    {
+     "power_kva": 34,
+     "subscription_price": 51.41,
+     "hc_price": 0.1382,
+     "hp_price": 0.17987
+    },
+    {
+     "power_kva": 35,
+     "subscription_price": 52.64,
+     "hc_price": 0.1382,
+     "hp_price": 0.17987
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 53.88,
+     "hc_price": 0.1382,
+     "hp_price": 0.17987
+    }
+   ]
+  },
+  {
+   "offer_name": "Électricité Sérénité",
+   "offer_type": "BASE",
+   "valid_from": "2026-02-01",
+   "valid_until": "2026-07-31",
+   "offer_url": "https://web.archive.org/web/20260510084317/https://particuliers.alpiq.fr/grille-tarifaire/particuliers/PRIX_SERENITE.pdf",
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 12.03,
+     "base_price": 0.1932
+    },
+    {
+     "power_kva": 4,
+     "subscription_price": 13.24,
+     "base_price": 0.1932
+    },
+    {
+     "power_kva": 5,
+     "subscription_price": 14.44,
+     "base_price": 0.1932
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 15.65,
+     "base_price": 0.1932
+    },
+    {
+     "power_kva": 7,
+     "subscription_price": 16.96,
+     "base_price": 0.19188
+    },
+    {
+     "power_kva": 8,
+     "subscription_price": 18.26,
+     "base_price": 0.19188
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.56,
+     "base_price": 0.19188
+    },
+    {
+     "power_kva": 10,
+     "subscription_price": 20.81,
+     "base_price": 0.19188
+    },
+    {
+     "power_kva": 11,
+     "subscription_price": 22.07,
+     "base_price": 0.19188
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.32,
+     "base_price": 0.19188
+    },
+    {
+     "power_kva": 13,
+     "subscription_price": 24.49,
+     "base_price": 0.19188
+    },
+    {
+     "power_kva": 14,
+     "subscription_price": 25.67,
+     "base_price": 0.19188
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 26.84,
+     "base_price": 0.19188
+    },
+    {
+     "power_kva": 16,
+     "subscription_price": 28.06,
+     "base_price": 0.19188
+    },
+    {
+     "power_kva": 17,
+     "subscription_price": 29.28,
+     "base_price": 0.19188
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 30.49,
+     "base_price": 0.19188
+    },
+    {
+     "power_kva": 19,
+     "subscription_price": 31.78,
+     "base_price": 0.19188
+    },
+    {
+     "power_kva": 20,
+     "subscription_price": 33.08,
+     "base_price": 0.19188
+    },
+    {
+     "power_kva": 21,
+     "subscription_price": 34.37,
+     "base_price": 0.19188
+    },
+    {
+     "power_kva": 22,
+     "subscription_price": 35.66,
+     "base_price": 0.19188
+    },
+    {
+     "power_kva": 23,
+     "subscription_price": 36.95,
+     "base_price": 0.19188
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 38.24,
+     "base_price": 0.19188
+    },
+    {
+     "power_kva": 25,
+     "subscription_price": 39.43,
+     "base_price": 0.19188
+    },
+    {
+     "power_kva": 26,
+     "subscription_price": 40.62,
+     "base_price": 0.19188
+    },
+    {
+     "power_kva": 27,
+     "subscription_price": 41.8,
+     "base_price": 0.19188
+    },
+    {
+     "power_kva": 28,
+     "subscription_price": 42.99,
+     "base_price": 0.19188
+    },
+    {
+     "power_kva": 29,
+     "subscription_price": 44.18,
+     "base_price": 0.19188
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 45.37,
+     "base_price": 0.19188
+    },
+    {
+     "power_kva": 31,
+     "subscription_price": 46.56,
+     "base_price": 0.19188
+    },
+    {
+     "power_kva": 32,
+     "subscription_price": 47.76,
+     "base_price": 0.19188
+    },
+    {
+     "power_kva": 33,
+     "subscription_price": 48.95,
+     "base_price": 0.19188
+    },
+    {
+     "power_kva": 34,
+     "subscription_price": 50.15,
+     "base_price": 0.19188
+    },
+    {
+     "power_kva": 35,
+     "subscription_price": 51.35,
+     "base_price": 0.19188
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 52.54,
+     "base_price": 0.19188
+    }
+   ]
+  },
+  {
+   "offer_name": "Électricité Sérénité",
+   "offer_type": "BASE",
+   "valid_from": "2026-08-01",
+   "offer_url": "https://particuliers.alpiq.fr/grille-tarifaire/particuliers/gtr_elec_part.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 12.13,
+     "base_price": 0.19925
+    },
+    {
+     "power_kva": 4,
+     "subscription_price": 13.37,
+     "base_price": 0.19925
+    },
+    {
+     "power_kva": 5,
+     "subscription_price": 14.62,
+     "base_price": 0.19925
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 15.86,
+     "base_price": 0.19925
+    },
+    {
+     "power_kva": 7,
+     "subscription_price": 17.2,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 8,
+     "subscription_price": 18.54,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.88,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 10,
+     "subscription_price": 21.18,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 11,
+     "subscription_price": 22.47,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.76,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 13,
+     "subscription_price": 24.97,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 14,
+     "subscription_price": 26.19,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.4,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 16,
+     "subscription_price": 28.65,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 17,
+     "subscription_price": 29.89,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 31.14,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 19,
+     "subscription_price": 32.47,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 20,
+     "subscription_price": 33.81,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 21,
+     "subscription_price": 35.14,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 22,
+     "subscription_price": 36.47,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 23,
+     "subscription_price": 37.8,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 39.14,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 25,
+     "subscription_price": 40.36,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 26,
+     "subscription_price": 41.58,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 27,
+     "subscription_price": 42.8,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 28,
+     "subscription_price": 44.03,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 29,
+     "subscription_price": 45.25,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 46.47,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 31,
+     "subscription_price": 47.7,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 32,
+     "subscription_price": 48.94,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 33,
+     "subscription_price": 50.17,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 34,
+     "subscription_price": 51.41,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 35,
+     "subscription_price": 52.64,
+     "base_price": 0.1977
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 53.88,
+     "base_price": 0.1977
+    }
+   ]
+  },
+  {
+   "offer_name": "Électricité Sérénité",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-02-01",
+   "valid_until": "2026-07-31",
+   "offer_url": "https://web.archive.org/web/20260510084317/https://particuliers.alpiq.fr/grille-tarifaire/particuliers/PRIX_SERENITE.pdf",
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 15.65,
+     "hc_price": 0.15726,
+     "hp_price": 0.20561
+    },
+    {
+     "power_kva": 7,
+     "subscription_price": 16.96,
+     "hc_price": 0.15726,
+     "hp_price": 0.20561
+    },
+    {
+     "power_kva": 8,
+     "subscription_price": 18.26,
+     "hc_price": 0.15726,
+     "hp_price": 0.20561
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.56,
+     "hc_price": 0.15726,
+     "hp_price": 0.20561
+    },
+    {
+     "power_kva": 10,
+     "subscription_price": 20.81,
+     "hc_price": 0.15726,
+     "hp_price": 0.20561
+    },
+    {
+     "power_kva": 11,
+     "subscription_price": 22.07,
+     "hc_price": 0.15726,
+     "hp_price": 0.20561
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.32,
+     "hc_price": 0.15726,
+     "hp_price": 0.20561
+    },
+    {
+     "power_kva": 13,
+     "subscription_price": 24.49,
+     "hc_price": 0.15726,
+     "hp_price": 0.20561
+    },
+    {
+     "power_kva": 14,
+     "subscription_price": 25.67,
+     "hc_price": 0.15726,
+     "hp_price": 0.20561
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 26.84,
+     "hc_price": 0.15726,
+     "hp_price": 0.20561
+    },
+    {
+     "power_kva": 16,
+     "subscription_price": 28.06,
+     "hc_price": 0.15726,
+     "hp_price": 0.20561
+    },
+    {
+     "power_kva": 17,
+     "subscription_price": 29.28,
+     "hc_price": 0.15726,
+     "hp_price": 0.20561
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 30.49,
+     "hc_price": 0.15726,
+     "hp_price": 0.20561
+    },
+    {
+     "power_kva": 19,
+     "subscription_price": 31.78,
+     "hc_price": 0.15726,
+     "hp_price": 0.20561
+    },
+    {
+     "power_kva": 20,
+     "subscription_price": 33.08,
+     "hc_price": 0.15726,
+     "hp_price": 0.20561
+    },
+    {
+     "power_kva": 21,
+     "subscription_price": 34.37,
+     "hc_price": 0.15726,
+     "hp_price": 0.20561
+    },
+    {
+     "power_kva": 22,
+     "subscription_price": 35.66,
+     "hc_price": 0.15726,
+     "hp_price": 0.20561
+    },
+    {
+     "power_kva": 23,
+     "subscription_price": 36.95,
+     "hc_price": 0.15726,
+     "hp_price": 0.20561
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 38.24,
+     "hc_price": 0.15726,
+     "hp_price": 0.20561
+    },
+    {
+     "power_kva": 25,
+     "subscription_price": 39.43,
+     "hc_price": 0.15726,
+     "hp_price": 0.20561
+    },
+    {
+     "power_kva": 26,
+     "subscription_price": 40.62,
+     "hc_price": 0.15726,
+     "hp_price": 0.20561
+    },
+    {
+     "power_kva": 27,
+     "subscription_price": 41.8,
+     "hc_price": 0.15726,
+     "hp_price": 0.20561
+    },
+    {
+     "power_kva": 28,
+     "subscription_price": 42.99,
+     "hc_price": 0.15726,
+     "hp_price": 0.20561
+    },
+    {
+     "power_kva": 29,
+     "subscription_price": 44.18,
+     "hc_price": 0.15726,
+     "hp_price": 0.20561
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 45.37,
+     "hc_price": 0.15726,
+     "hp_price": 0.20561
+    },
+    {
+     "power_kva": 31,
+     "subscription_price": 46.56,
+     "hc_price": 0.15726,
+     "hp_price": 0.20561
+    },
+    {
+     "power_kva": 32,
+     "subscription_price": 47.76,
+     "hc_price": 0.15726,
+     "hp_price": 0.20561
+    },
+    {
+     "power_kva": 33,
+     "subscription_price": 48.95,
+     "hc_price": 0.15726,
+     "hp_price": 0.20561
+    },
+    {
+     "power_kva": 34,
+     "subscription_price": 50.15,
+     "hc_price": 0.15726,
+     "hp_price": 0.20561
+    },
+    {
+     "power_kva": 35,
+     "subscription_price": 51.35,
+     "hc_price": 0.15726,
+     "hp_price": 0.20561
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 52.54,
+     "hc_price": 0.15726,
+     "hp_price": 0.20561
+    }
+   ]
+  },
+  {
+   "offer_name": "Électricité Sérénité",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-08-01",
+   "offer_url": "https://particuliers.alpiq.fr/grille-tarifaire/particuliers/gtr_elec_part.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 15.86,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 7,
+     "subscription_price": 17.2,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 8,
+     "subscription_price": 18.54,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.88,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 10,
+     "subscription_price": 21.18,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 11,
+     "subscription_price": 22.47,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.76,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 13,
+     "subscription_price": 24.97,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 14,
+     "subscription_price": 26.19,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.4,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 16,
+     "subscription_price": 28.65,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 17,
+     "subscription_price": 29.89,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 31.14,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 19,
+     "subscription_price": 32.47,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 20,
+     "subscription_price": 33.81,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 21,
+     "subscription_price": 35.14,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 22,
+     "subscription_price": 36.47,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 23,
+     "subscription_price": 37.8,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 39.14,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 25,
+     "subscription_price": 40.36,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 26,
+     "subscription_price": 41.58,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 27,
+     "subscription_price": 42.8,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 28,
+     "subscription_price": 44.03,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 29,
+     "subscription_price": 45.25,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 46.47,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 31,
+     "subscription_price": 47.7,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 32,
+     "subscription_price": 48.94,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 33,
+     "subscription_price": 50.17,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 34,
+     "subscription_price": 51.41,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 35,
+     "subscription_price": 52.64,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 53.88,
+     "hc_price": 0.15829,
+     "hp_price": 0.21334
+    }
+   ]
+  }
+ ]
+}

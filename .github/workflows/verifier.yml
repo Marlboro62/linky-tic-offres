@@ -1,0 +1,22 @@
+name: Vérification du catalogue
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Tests des outils
+        run: python -m unittest discover -s tests -v
+      - name: Fichiers fournisseurs valides et catalogue.json à jour
+        run: python outils/construire.py --verifier

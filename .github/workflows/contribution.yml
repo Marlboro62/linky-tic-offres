@@ -1,0 +1,77 @@
+name: Contribution d'offres
+
+on:
+  issues:
+    types: [opened, edited, labeled]
+
+concurrency:
+  group: contribution-${{ github.event.issue.number }}
+
+jobs:
+  verifier:
+    # Vérification automatique à chaque dépôt ou modification d'une contribution
+    if: github.event.action != 'labeled' && contains(github.event.issue.labels.*.name, 'contribution')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Vérifier et commenter
+        env:
+          CORPS: ${{ github.event.issue.body }}
+          GH_TOKEN: ${{ github.token }}
+          NUMERO: ${{ github.event.issue.number }}
+        run: |
+          printf '%s' "$CORPS" > "$RUNNER_TEMP/corps.md"
+          set +e
+          python outils/contribution.py verifier "$RUNNER_TEMP/corps.md" > "$RUNNER_TEMP/rapport.md"
+          code=$?
+          set -e
+          gh issue comment "$NUMERO" --body-file "$RUNNER_TEMP/rapport.md"
+          if [ "$code" -ne 0 ]; then gh issue edit "$NUMERO" --add-label "à corriger"; else gh issue edit "$NUMERO" --remove-label "à corriger" || true; fi
+
+  appliquer:
+    # Un modérateur (droit d'étiqueter) ajoute « validé » : la contribution est fusionnée sur une branche
+    if: github.event.action == 'labeled' && github.event.label.name == 'validé'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Fusionner sur une branche et proposer la PR
+        env:
+          CORPS: ${{ github.event.issue.body }}
+          GH_TOKEN: ${{ github.token }}
+          NUMERO: ${{ github.event.issue.number }}
+          DEPOT: ${{ github.repository }}
+        run: |
+          printf '%s' "$CORPS" > "$RUNNER_TEMP/corps.md"
+          python outils/contribution.py appliquer "$RUNNER_TEMP/corps.md" > "$RUNNER_TEMP/rapport.md"
+          python outils/construire.py
+          if git diff --quiet; then
+            gh issue comment "$NUMERO" --body "Rien à changer : ces grilles sont déjà dans le catalogue."
+            exit 0
+          fi
+          branche="contribution-$NUMERO"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branche"
+          git add fournisseurs catalogue.json
+          git commit -m "Offres : contribution #$NUMERO"
+          git push --force origin "$branche"
+          {
+            echo "La contribution est prête sur la branche \`$branche\`."
+            echo
+            echo "👉 [Ouvrir la pull request](https://github.com/$DEPOT/compare/main...$branche?expand=1&title=Offres%20:%20contribution%20%23$NUMERO&body=Closes%20%23$NUMERO)"
+            echo
+            cat "$RUNNER_TEMP/rapport.md"
+          } > "$RUNNER_TEMP/commentaire.md"
+          gh issue comment "$NUMERO" --body-file "$RUNNER_TEMP/commentaire.md"

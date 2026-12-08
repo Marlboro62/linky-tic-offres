@@ -1,0 +1,981 @@
+{
+ "provider_name": "Alterna",
+ "data_source": "Amorçage depuis le catalogue communautaire public de MyElectricalData (myelectricaldata.fr)",
+ "extraction_date": "2026-12-08",
+ "offers": [
+  {
+   "offer_name": "Mon électricité du coin",
+   "offer_type": "BASE",
+   "valid_from": "2026-08-01",
+   "valid_until": "2026-08-31",
+   "offer_url": "https://cdn.prod.website-files.com/615af985c108852be8901cfa/6a6c9971356447540754ff02_DOC%20Grille%20Tarifaire%20Mon%20e%CC%81lectricite%CC%81%20du%20coin%20-%20FIXE%201%20an%20010826.pdf",
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 13.93,
+     "base_price": 0.1968
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 17.66,
+     "base_price": 0.1968
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 22.28,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 26.16,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 29.8,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 33.54,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 41.54,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 48.87,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 56.28,
+     "base_price": 0.1953
+    }
+   ]
+  },
+  {
+   "offer_name": "Mon électricité du coin",
+   "offer_type": "BASE",
+   "valid_from": "2026-09-01",
+   "offer_url": "https://cdn.prod.website-files.com/615af985c108852be8901cfa/6ac8dffea9d1c5dd3e3b19c6_DOCGRI-1.PDF",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 13.93,
+     "base_price": 0.1968
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 17.66,
+     "base_price": 0.1968
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 22.28,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 26.16,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 29.8,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 33.54,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 41.54,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 48.87,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 56.28,
+     "base_price": 0.1953
+    }
+   ]
+  },
+  {
+   "offer_name": "Mon électricité du coin",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-08-01",
+   "valid_until": "2026-08-31",
+   "offer_url": "https://cdn.prod.website-files.com/615af985c108852be8901cfa/6a6c9971356447540754ff02_DOC%20Grille%20Tarifaire%20Mon%20e%CC%81lectricite%CC%81%20du%20coin%20-%20FIXE%201%20an%20010826.pdf",
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 17.66,
+     "hc_price": 0.1565,
+     "hp_price": 0.2107
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 22.5,
+     "hc_price": 0.1565,
+     "hp_price": 0.2107
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 26.53,
+     "hc_price": 0.1565,
+     "hp_price": 0.2107
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 30.26,
+     "hc_price": 0.1565,
+     "hp_price": 0.2107
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 34.1,
+     "hc_price": 0.1565,
+     "hp_price": 0.2107
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 42.28,
+     "hc_price": 0.1565,
+     "hp_price": 0.2107
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 49.8,
+     "hc_price": 0.1565,
+     "hp_price": 0.2107
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 57.39,
+     "hc_price": 0.1565,
+     "hp_price": 0.2107
+    }
+   ]
+  },
+  {
+   "offer_name": "Mon électricité du coin",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-09-01",
+   "offer_url": "https://cdn.prod.website-files.com/615af985c108852be8901cfa/6ac8dffea9d1c5dd3e3b19c6_DOCGRI-1.PDF",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 13.93,
+     "hc_price": 0.1565,
+     "hp_price": 0.2107
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 17.66,
+     "hc_price": 0.1565,
+     "hp_price": 0.2107
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 22.56,
+     "hc_price": 0.1565,
+     "hp_price": 0.2107
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 26.53,
+     "hc_price": 0.1565,
+     "hp_price": 0.2107
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 30.26,
+     "hc_price": 0.1565,
+     "hp_price": 0.2107
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 34.1,
+     "hc_price": 0.1565,
+     "hp_price": 0.2107
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 42.28,
+     "hc_price": 0.1565,
+     "hp_price": 0.2107
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 49.8,
+     "hc_price": 0.1565,
+     "hp_price": 0.2107
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 57.39,
+     "hc_price": 0.1565,
+     "hp_price": 0.2107
+    }
+   ]
+  },
+  {
+   "offer_name": "Mon électricité française fixe 1 an",
+   "offer_type": "BASE",
+   "valid_from": "2026-08-01",
+   "valid_until": "2026-08-31",
+   "offer_url": "https://cdn.prod.website-files.com/615af985c108852be8901cfa/6a6c9971356447540754ff02_DOC%20Grille%20Tarifaire%20Mon%20e%CC%81lectricite%CC%81%20du%20coin%20-%20FIXE%201%20an%20010826.pdf",
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 13.93,
+     "base_price": 0.1919
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 17.66,
+     "base_price": 0.1919
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 22.28,
+     "base_price": 0.1904
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 26.16,
+     "base_price": 0.1904
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 29.8,
+     "base_price": 0.1904
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 33.54,
+     "base_price": 0.1904
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 41.54,
+     "base_price": 0.1904
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 48.87,
+     "base_price": 0.1904
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 56.28,
+     "base_price": 0.1904
+    }
+   ]
+  },
+  {
+   "offer_name": "Mon électricité française fixe 1 an",
+   "offer_type": "BASE",
+   "valid_from": "2026-09-01",
+   "offer_url": "https://cdn.prod.website-files.com/615af985c108852be8901cfa/6ac8dfff5bf0ec34b3f09655_DOC%20GT%20Mon%20e%CC%81lectricite%CC%81%20franc%CC%A7aise%20010926.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 13.93,
+     "base_price": 0.1919
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 17.66,
+     "base_price": 0.1919
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 22.28,
+     "base_price": 0.1904
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 26.16,
+     "base_price": 0.1904
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 29.8,
+     "base_price": 0.1904
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 33.54,
+     "base_price": 0.1904
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 41.54,
+     "base_price": 0.1904
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 48.87,
+     "base_price": 0.1904
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 56.28,
+     "base_price": 0.1904
+    }
+   ]
+  },
+  {
+   "offer_name": "Mon électricité française fixe 1 an",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-08-01",
+   "valid_until": "2026-08-31",
+   "offer_url": "https://cdn.prod.website-files.com/615af985c108852be8901cfa/6a6c9971356447540754ff02_DOC%20Grille%20Tarifaire%20Mon%20e%CC%81lectricite%CC%81%20du%20coin%20-%20FIXE%201%20an%20010826.pdf",
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 17.66,
+     "hc_price": 0.1528,
+     "hp_price": 0.2054
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 22.5,
+     "hc_price": 0.1528,
+     "hp_price": 0.2054
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 26.53,
+     "hc_price": 0.1528,
+     "hp_price": 0.2054
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 30.26,
+     "hc_price": 0.1528,
+     "hp_price": 0.2054
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 34.1,
+     "hc_price": 0.1528,
+     "hp_price": 0.2054
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 42.28,
+     "hc_price": 0.1528,
+     "hp_price": 0.2054
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 49.8,
+     "hc_price": 0.1528,
+     "hp_price": 0.2054
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 57.39,
+     "hc_price": 0.1528,
+     "hp_price": 0.2054
+    }
+   ]
+  },
+  {
+   "offer_name": "Mon électricité française fixe 1 an",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-09-01",
+   "offer_url": "https://cdn.prod.website-files.com/615af985c108852be8901cfa/6ac8dfff5bf0ec34b3f09655_DOC%20GT%20Mon%20e%CC%81lectricite%CC%81%20franc%CC%A7aise%20010926.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 13.93,
+     "hc_price": 0.1528,
+     "hp_price": 0.2054
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 17.66,
+     "hc_price": 0.1528,
+     "hp_price": 0.2054
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 22.56,
+     "hc_price": 0.1528,
+     "hp_price": 0.2054
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 26.53,
+     "hc_price": 0.1528,
+     "hp_price": 0.2054
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 30.26,
+     "hc_price": 0.1528,
+     "hp_price": 0.2054
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 34.1,
+     "hc_price": 0.1528,
+     "hp_price": 0.2054
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 42.28,
+     "hc_price": 0.1528,
+     "hp_price": 0.2054
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 49.8,
+     "hc_price": 0.1528,
+     "hp_price": 0.2054
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 57.39,
+     "hc_price": 0.1528,
+     "hp_price": 0.2054
+    }
+   ]
+  },
+  {
+   "offer_name": "Mon électricité française indexée",
+   "offer_type": "BASE",
+   "valid_from": "2026-08-01",
+   "valid_until": "2026-08-31",
+   "offer_url": "https://cdn.prod.website-files.com/615af985c108852be8901cfa/6a6c9971356447540754ff02_DOC%20Grille%20Tarifaire%20Mon%20e%CC%81lectricite%CC%81%20du%20coin%20-%20FIXE%201%20an%20010826.pdf",
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 13.93,
+     "base_price": 0.1919
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 17.66,
+     "base_price": 0.1919
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 22.28,
+     "base_price": 0.1904
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 26.16,
+     "base_price": 0.1904
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 29.8,
+     "base_price": 0.1904
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 33.54,
+     "base_price": 0.1904
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 41.54,
+     "base_price": 0.1904
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 48.87,
+     "base_price": 0.1904
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 56.28,
+     "base_price": 0.1904
+    }
+   ]
+  },
+  {
+   "offer_name": "Mon électricité française indexée",
+   "offer_type": "BASE",
+   "valid_from": "2026-09-01",
+   "offer_url": "https://cdn.prod.website-files.com/615af985c108852be8901cfa/6ac8dffff79ece3067d180e2_DOC%20Grille%20Tarifaire%20elec%20Mon%20e%CC%81lectricite%CC%81%20franc%CC%A7aise%20indexe%CC%81e%20010726%20-%20HPHC%203%20kVA%20010926.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 13.93,
+     "base_price": 0.1919
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 17.66,
+     "base_price": 0.1919
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 22.28,
+     "base_price": 0.1904
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 26.16,
+     "base_price": 0.1904
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 29.8,
+     "base_price": 0.1904
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 33.54,
+     "base_price": 0.1904
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 41.54,
+     "base_price": 0.1904
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 48.87,
+     "base_price": 0.1904
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 56.28,
+     "base_price": 0.1904
+    }
+   ]
+  },
+  {
+   "offer_name": "Mon électricité française indexée",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-08-01",
+   "valid_until": "2026-08-31",
+   "offer_url": "https://cdn.prod.website-files.com/615af985c108852be8901cfa/6a6c9971356447540754ff02_DOC%20Grille%20Tarifaire%20Mon%20e%CC%81lectricite%CC%81%20du%20coin%20-%20FIXE%201%20an%20010826.pdf",
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 17.66,
+     "hc_price": 0.1528,
+     "hp_price": 0.2054
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 22.56,
+     "hc_price": 0.1528,
+     "hp_price": 0.2054
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 26.53,
+     "hc_price": 0.1528,
+     "hp_price": 0.2054
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 30.26,
+     "hc_price": 0.1528,
+     "hp_price": 0.2054
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 34.1,
+     "hc_price": 0.1528,
+     "hp_price": 0.2054
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 42.28,
+     "hc_price": 0.1528,
+     "hp_price": 0.2054
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 49.8,
+     "hc_price": 0.1528,
+     "hp_price": 0.2054
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 57.39,
+     "hc_price": 0.1528,
+     "hp_price": 0.2054
+    }
+   ]
+  },
+  {
+   "offer_name": "Mon électricité française indexée",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-09-01",
+   "offer_url": "https://cdn.prod.website-files.com/615af985c108852be8901cfa/6ac8dffff79ece3067d180e2_DOC%20Grille%20Tarifaire%20elec%20Mon%20e%CC%81lectricite%CC%81%20franc%CC%A7aise%20indexe%CC%81e%20010726%20-%20HPHC%203%20kVA%20010926.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 13.93,
+     "hc_price": 0.1528,
+     "hp_price": 0.2054
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 17.66,
+     "hc_price": 0.1528,
+     "hp_price": 0.2054
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 22.56,
+     "hc_price": 0.1528,
+     "hp_price": 0.2054
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 26.53,
+     "hc_price": 0.1528,
+     "hp_price": 0.2054
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 30.26,
+     "hc_price": 0.1528,
+     "hp_price": 0.2054
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 34.1,
+     "hc_price": 0.1528,
+     "hp_price": 0.2054
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 42.28,
+     "hc_price": 0.1528,
+     "hp_price": 0.2054
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 49.8,
+     "hc_price": 0.1528,
+     "hp_price": 0.2054
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 57.39,
+     "hc_price": 0.1528,
+     "hp_price": 0.2054
+    }
+   ]
+  },
+  {
+   "offer_name": "Électricité verte 100% française",
+   "offer_type": "BASE",
+   "valid_from": "2026-02-05",
+   "valid_until": "2026-07-31",
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 11.25,
+     "base_price": 0.1734
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 14.78,
+     "base_price": 0.1734
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 18.49,
+     "base_price": 0.1734
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 22.21,
+     "base_price": 0.1734
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 25.74,
+     "base_price": 0.1734
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 29.23,
+     "base_price": 0.1734
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 36.84,
+     "base_price": 0.1734
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 44.07,
+     "base_price": 0.1734
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 51.5,
+     "base_price": 0.1734
+    }
+   ]
+  },
+  {
+   "offer_name": "Électricité verte 100% française",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-02-05",
+   "valid_until": "2026-07-31",
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 15.05,
+     "hc_price": 0.1461,
+     "hp_price": 0.1844
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.19,
+     "hc_price": 0.1461,
+     "hp_price": 0.1844
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.01,
+     "hc_price": 0.1461,
+     "hp_price": 0.1844
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 26.63,
+     "hc_price": 0.1461,
+     "hp_price": 0.1844
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 30.35,
+     "hc_price": 0.1461,
+     "hp_price": 0.1844
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 38.25,
+     "hc_price": 0.1461,
+     "hp_price": 0.1844
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 45.55,
+     "hc_price": 0.1461,
+     "hp_price": 0.1844
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 52.91,
+     "hc_price": 0.1461,
+     "hp_price": 0.1844
+    }
+   ]
+  },
+  {
+   "offer_name": "Électricité verte 100% locale",
+   "offer_type": "BASE",
+   "valid_from": "2026-02-05",
+   "valid_until": "2026-07-31",
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 11.25,
+     "base_price": 0.1772
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 14.78,
+     "base_price": 0.1772
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 18.49,
+     "base_price": 0.1772
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 22.21,
+     "base_price": 0.1772
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 25.74,
+     "base_price": 0.1772
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 29.23,
+     "base_price": 0.1772
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 36.84,
+     "base_price": 0.1772
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 44.07,
+     "base_price": 0.1772
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 51.5,
+     "base_price": 0.1772
+    }
+   ]
+  },
+  {
+   "offer_name": "Électricité verte 100% locale",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-02-05",
+   "valid_until": "2026-07-31",
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 15.06,
+     "hc_price": 0.1638,
+     "hp_price": 0.207
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.23,
+     "hc_price": 0.1638,
+     "hp_price": 0.207
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.1,
+     "hc_price": 0.1638,
+     "hp_price": 0.207
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 26.76,
+     "hc_price": 0.1638,
+     "hp_price": 0.207
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 30.53,
+     "hc_price": 0.1638,
+     "hp_price": 0.207
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 38.44,
+     "hc_price": 0.1638,
+     "hp_price": 0.207
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 45.56,
+     "hc_price": 0.1638,
+     "hp_price": 0.207
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 52.89,
+     "hc_price": 0.1638,
+     "hp_price": 0.207
+    }
+   ]
+  },
+  {
+   "offer_name": "Électricité verte 100% Véhicule électrique",
+   "offer_type": "SEASONAL",
+   "valid_from": "2026-02-05",
+   "valid_until": "2026-07-31",
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 16.65,
+     "hc_price_summer": 0.1564,
+     "hp_price_summer": 0.1963,
+     "hc_price_winter": 0.1645,
+     "hp_price_winter": 0.2074
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 20.83,
+     "hc_price_summer": 0.1564,
+     "hp_price_summer": 0.1963,
+     "hc_price_winter": 0.1645,
+     "hp_price_winter": 0.2074
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 25.01,
+     "hc_price_summer": 0.1564,
+     "hp_price_summer": 0.1963,
+     "hc_price_winter": 0.1645,
+     "hp_price_winter": 0.2074
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 29.19,
+     "hc_price_summer": 0.1564,
+     "hp_price_summer": 0.1963,
+     "hc_price_winter": 0.1645,
+     "hp_price_winter": 0.2074
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 33.37,
+     "hc_price_summer": 0.1564,
+     "hp_price_summer": 0.1963,
+     "hc_price_winter": 0.1645,
+     "hp_price_winter": 0.2074
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 41.74,
+     "hc_price_summer": 0.1564,
+     "hp_price_summer": 0.1963,
+     "hc_price_winter": 0.1645,
+     "hp_price_winter": 0.2074
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 50.1,
+     "hc_price_summer": 0.1564,
+     "hp_price_summer": 0.1963,
+     "hc_price_winter": 0.1645,
+     "hp_price_winter": 0.2074
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 58.46,
+     "hc_price_summer": 0.1564,
+     "hp_price_summer": 0.1963,
+     "hc_price_winter": 0.1645,
+     "hp_price_winter": 0.2074
+    }
+   ]
+  }
+ ]
+}

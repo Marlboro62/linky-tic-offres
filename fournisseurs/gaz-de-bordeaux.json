@@ -1,0 +1,458 @@
+{
+ "provider_name": "Gaz de bordeaux",
+ "data_source": "Amorçage depuis le catalogue communautaire public de MyElectricalData (myelectricaldata.fr)",
+ "extraction_date": "2026-12-08",
+ "offers": [
+  {
+   "offer_name": "Ecodigo BASE (automne 2026)",
+   "offer_type": "BASE",
+   "valid_from": "2026-11-24",
+   "offer_url": "https://cdn.ecodigo.fr/price_lists/517ce6ee-48d5-4291-b3be-379710ced088/d3db0d98-49cd-49b3-984b-208ac6ddb019.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 12.13,
+     "base_price": 0.18863
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 15.86,
+     "base_price": 0.18863
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.88,
+     "base_price": 0.18718
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.76,
+     "base_price": 0.18718
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.4,
+     "base_price": 0.18718
+    }
+   ]
+  },
+  {
+   "offer_name": "ECODIGO ELEC",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-09-01",
+   "valid_until": "2026-09-30",
+   "offer_url": "https://cdn-wp.ecodigo.fr/uploads/2026/09/Grille-tarifaire-Elec-GAZ-DE-BORDEAUX-202609.pdf",
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 15.86,
+     "hc_price": 0.132,
+     "hp_price": 0.1752
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.88,
+     "hc_price": 0.132,
+     "hp_price": 0.1752
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.76,
+     "hc_price": 0.132,
+     "hp_price": 0.1752
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.4,
+     "hc_price": 0.132,
+     "hp_price": 0.1752
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 31.14,
+     "hc_price": 0.132,
+     "hp_price": 0.1752
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 39.14,
+     "hc_price": 0.132,
+     "hp_price": 0.1752
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 46.47,
+     "hc_price": 0.132,
+     "hp_price": 0.1752
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 53.88,
+     "hc_price": 0.132,
+     "hp_price": 0.1752
+    }
+   ]
+  },
+  {
+   "offer_name": "Ecodigo Elec Juillet 2026",
+   "offer_type": "BASE",
+   "valid_from": "2026-07-01",
+   "offer_url": "https://cdn-wp.ecodigo.fr/uploads/2026/06/Grille-tarifaire-Elec-GAZ-DE-BORDEAUX-202606.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 12.02,
+     "base_price": 0.1579
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 15.65,
+     "base_price": 0.1579
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.56,
+     "base_price": 0.1569
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.32,
+     "base_price": 0.1569
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 26.85,
+     "base_price": 0.1569
+    }
+   ]
+  },
+  {
+   "offer_name": "Ecodigo Elec Juillet 2026",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-07-01",
+   "offer_url": "https://cdn-wp.ecodigo.fr/uploads/2026/06/Grille-tarifaire-Elec-GAZ-DE-BORDEAUX-202606.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 15.65,
+     "hc_price": 0.13,
+     "hp_price": 0.1675
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.56,
+     "hc_price": 0.13,
+     "hp_price": 0.1675
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.32,
+     "hc_price": 0.13,
+     "hp_price": 0.1675
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 26.85,
+     "hc_price": 0.13,
+     "hp_price": 0.1675
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 30.49,
+     "hc_price": 0.13,
+     "hp_price": 0.1675
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 38.24,
+     "hc_price": 0.13,
+     "hp_price": 0.1675
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 45.37,
+     "hc_price": 0.13,
+     "hp_price": 0.1675
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 52.54,
+     "hc_price": 0.13,
+     "hp_price": 0.1675
+    }
+   ]
+  },
+  {
+   "offer_name": "Ecodigo Elec Septembre 2026",
+   "offer_type": "BASE",
+   "valid_from": "2026-11-09",
+   "offer_url": "https://cdn-wp.ecodigo.fr/uploads/2026/06/Grille-tarifaire-Elec-GAZ-DE-BORDEAUX-202606.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 12.13,
+     "base_price": 0.18863
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 15.86,
+     "base_price": 0.18863
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.88,
+     "base_price": 0.18718
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.76,
+     "base_price": 0.18718
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.4,
+     "base_price": 0.18718
+    }
+   ]
+  },
+  {
+   "offer_name": "Ecodigo Elec Septembre 2026",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-11-09",
+   "offer_url": "https://cdn-wp.ecodigo.fr/uploads/2026/06/Grille-tarifaire-Elec-GAZ-DE-BORDEAUX-202606.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 15.86,
+     "hc_price": 0.15035,
+     "hp_price": 0.2018
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.88,
+     "hc_price": 0.15035,
+     "hp_price": 0.2018
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.76,
+     "hc_price": 0.15035,
+     "hp_price": 0.2018
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.4,
+     "hc_price": 0.15035,
+     "hp_price": 0.2018
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 31.14,
+     "hc_price": 0.15035,
+     "hp_price": 0.2018
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 39.14,
+     "hc_price": 0.15035,
+     "hp_price": 0.2018
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 46.47,
+     "hc_price": 0.15035,
+     "hp_price": 0.2018
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 53.88,
+     "hc_price": 0.15035,
+     "hp_price": 0.2018
+    }
+   ]
+  },
+  {
+   "offer_name": "NovaFixe Élec",
+   "offer_type": "BASE",
+   "valid_from": "2025-02-01",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 12.13,
+     "base_price": 0.18373
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 15.87,
+     "base_price": 0.18373
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.88,
+     "base_price": 0.18233
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.76,
+     "base_price": 0.18233
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.4,
+     "base_price": 0.18233
+    }
+   ]
+  },
+  {
+   "offer_name": "NovaFixe Élec",
+   "offer_type": "HC_HP",
+   "valid_from": "2025-02-01",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 15.87,
+     "hc_price": 0.14669,
+     "hp_price": 0.19648
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.88,
+     "hc_price": 0.14669,
+     "hp_price": 0.19648
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.76,
+     "hc_price": 0.14669,
+     "hp_price": 0.19648
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.4,
+     "hc_price": 0.14669,
+     "hp_price": 0.19648
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 31.14,
+     "hc_price": 0.14669,
+     "hp_price": 0.19648
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 39.13,
+     "hc_price": 0.14669,
+     "hp_price": 0.19648
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 46.46,
+     "hc_price": 0.14669,
+     "hp_price": 0.19648
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 53.88,
+     "hc_price": 0.14669,
+     "hp_price": 0.19648
+    }
+   ]
+  },
+  {
+   "offer_name": "NovaFlex Élec",
+   "offer_type": "BASE",
+   "valid_from": "2026-10-01",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 12.13,
+     "base_price": 0.1919
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 15.87,
+     "base_price": 0.1919
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.88,
+     "base_price": 0.19042
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.76,
+     "base_price": 0.19042
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.4,
+     "base_price": 0.19042
+    }
+   ]
+  },
+  {
+   "offer_name": "NovaFlex Élec",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-10-01",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 15.87,
+     "hc_price": 0.1528,
+     "hp_price": 0.20536
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.88,
+     "hc_price": 0.1528,
+     "hp_price": 0.20536
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.76,
+     "hc_price": 0.1528,
+     "hp_price": 0.20536
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.4,
+     "hc_price": 0.1528,
+     "hp_price": 0.20536
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 31.14,
+     "hc_price": 0.1528,
+     "hp_price": 0.20536
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 39.13,
+     "hc_price": 0.1528,
+     "hp_price": 0.20536
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 46.46,
+     "hc_price": 0.1528,
+     "hp_price": 0.20536
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 53.88,
+     "hc_price": 0.1528,
+     "hp_price": 0.20536
+    }
+   ]
+  }
+ ]
+}

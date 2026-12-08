@@ -1,0 +1,124 @@
+{
+ "provider_name": "Plenitude",
+ "data_source": "Amorçage depuis le catalogue communautaire public de MyElectricalData (myelectricaldata.fr)",
+ "extraction_date": "2026-12-08",
+ "offers": [
+  {
+   "offer_name": "Pleniweb 1 an",
+   "offer_type": "BASE",
+   "valid_from": "2026-10-01",
+   "offer_url": "https://www.eniplenitude.fr/content/dam/plenitude-fr/documents/pages-offres/offre-pleniweb/offre-pleniweb_1an_elec.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 14.53,
+     "base_price": 0.18373
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 18.26,
+     "base_price": 0.18373
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 22.28,
+     "base_price": 0.18233
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 26.16,
+     "base_price": 0.18233
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 29.8,
+     "base_price": 0.18233
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 33.54,
+     "base_price": 0.18233
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 41.54,
+     "base_price": 0.18233
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 48.87,
+     "base_price": 0.18233
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 56.81,
+     "base_price": 0.18233
+    }
+   ]
+  },
+  {
+   "offer_name": "Pleniweb 1 an",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-10-01",
+   "offer_url": "https://www.eniplenitude.fr/content/dam/plenitude-fr/documents/pages-offres/offre-pleniweb/offre-pleniweb_1an_elec.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 14.53,
+     "hc_price": 0.14669,
+     "hp_price": 0.19648
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 18.26,
+     "hc_price": 0.14669,
+     "hp_price": 0.19648
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 22.28,
+     "hc_price": 0.14669,
+     "hp_price": 0.19648
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 26.16,
+     "hc_price": 0.14669,
+     "hp_price": 0.19648
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 29.8,
+     "hc_price": 0.14669,
+     "hp_price": 0.19648
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 33.54,
+     "hc_price": 0.14669,
+     "hp_price": 0.19648
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 41.54,
+     "hc_price": 0.14669,
+     "hp_price": 0.19648
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 48.87,
+     "hc_price": 0.14669,
+     "hp_price": 0.19648
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 56.81,
+     "hc_price": 0.14669,
+     "hp_price": 0.19648
+    }
+   ]
+  }
+ ]
+}

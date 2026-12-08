@@ -1,0 +1,1609 @@
+{
+ "provider_name": "Octopus",
+ "data_source": "Amorçage depuis le catalogue communautaire public de MyElectricalData (myelectricaldata.fr)",
+ "extraction_date": "2026-12-08",
+ "offers": [
+  {
+   "offer_name": "Eco Fixe Base",
+   "offer_type": "SEASONAL",
+   "valid_from": "2026-08-12",
+   "offer_url": "https://a.storyblok.com/f/151412/x/f9e6edf063/grille-tarifaire-eco-fixe-aout-26-base.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 1,
+     "subscription_price": 9.71,
+     "hc_price_summer": 0.1919,
+     "hp_price_summer": 0.1919,
+     "hc_price_winter": 0.205,
+     "hp_price_winter": 0.205
+    },
+    {
+     "power_kva": 2,
+     "subscription_price": 10.92,
+     "hc_price_summer": 0.1919,
+     "hp_price_summer": 0.1919,
+     "hc_price_winter": 0.205,
+     "hp_price_winter": 0.205
+    },
+    {
+     "power_kva": 3,
+     "subscription_price": 12.13,
+     "hc_price_summer": 0.1919,
+     "hp_price_summer": 0.1919,
+     "hc_price_winter": 0.205,
+     "hp_price_winter": 0.205
+    },
+    {
+     "power_kva": 4,
+     "subscription_price": 13.4,
+     "hc_price_summer": 0.1919,
+     "hp_price_summer": 0.1919,
+     "hc_price_winter": 0.205,
+     "hp_price_winter": 0.205
+    },
+    {
+     "power_kva": 5,
+     "subscription_price": 14.64,
+     "hc_price_summer": 0.1919,
+     "hp_price_summer": 0.1919,
+     "hc_price_winter": 0.205,
+     "hp_price_winter": 0.205
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 15.86,
+     "hc_price_summer": 0.1707,
+     "hp_price_summer": 0.1707,
+     "hc_price_winter": 0.2245,
+     "hp_price_winter": 0.2245
+    },
+    {
+     "power_kva": 7,
+     "subscription_price": 17.35,
+     "hc_price_summer": 0.1743,
+     "hp_price_summer": 0.1743,
+     "hc_price_winter": 0.2277,
+     "hp_price_winter": 0.2277
+    },
+    {
+     "power_kva": 8,
+     "subscription_price": 18.62,
+     "hc_price_summer": 0.1743,
+     "hp_price_summer": 0.1743,
+     "hc_price_winter": 0.2277,
+     "hp_price_winter": 0.2277
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.88,
+     "hc_price_summer": 0.1743,
+     "hp_price_summer": 0.1743,
+     "hc_price_winter": 0.2277,
+     "hp_price_winter": 0.2277
+    },
+    {
+     "power_kva": 10,
+     "subscription_price": 21.22,
+     "hc_price_summer": 0.1743,
+     "hp_price_summer": 0.1743,
+     "hc_price_winter": 0.2277,
+     "hp_price_winter": 0.2277
+    },
+    {
+     "power_kva": 11,
+     "subscription_price": 22.49,
+     "hc_price_summer": 0.1743,
+     "hp_price_summer": 0.1743,
+     "hc_price_winter": 0.2277,
+     "hp_price_winter": 0.2277
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.76,
+     "hc_price_summer": 0.1743,
+     "hp_price_summer": 0.1743,
+     "hc_price_winter": 0.2277,
+     "hp_price_winter": 0.2277
+    },
+    {
+     "power_kva": 13,
+     "subscription_price": 24.88,
+     "hc_price_summer": 0.1743,
+     "hp_price_summer": 0.1743,
+     "hc_price_winter": 0.2277,
+     "hp_price_winter": 0.2277
+    },
+    {
+     "power_kva": 14,
+     "subscription_price": 26.14,
+     "hc_price_summer": 0.1743,
+     "hp_price_summer": 0.1743,
+     "hc_price_winter": 0.2277,
+     "hp_price_winter": 0.2277
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.4,
+     "hc_price_summer": 0.1743,
+     "hp_price_summer": 0.1743,
+     "hc_price_winter": 0.2277,
+     "hp_price_winter": 0.2277
+    },
+    {
+     "power_kva": 16,
+     "subscription_price": 28.63,
+     "hc_price_summer": 0.1743,
+     "hp_price_summer": 0.1743,
+     "hc_price_winter": 0.2277,
+     "hp_price_winter": 0.2277
+    },
+    {
+     "power_kva": 17,
+     "subscription_price": 29.89,
+     "hc_price_summer": 0.1743,
+     "hp_price_summer": 0.1743,
+     "hc_price_winter": 0.2277,
+     "hp_price_winter": 0.2277
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 31.14,
+     "hc_price_summer": 0.1743,
+     "hp_price_summer": 0.1743,
+     "hc_price_winter": 0.2277,
+     "hp_price_winter": 0.2277
+    },
+    {
+     "power_kva": 19,
+     "subscription_price": 32.75,
+     "hc_price_summer": 0.1743,
+     "hp_price_summer": 0.1743,
+     "hc_price_winter": 0.2277,
+     "hp_price_winter": 0.2277
+    },
+    {
+     "power_kva": 20,
+     "subscription_price": 34.03,
+     "hc_price_summer": 0.1743,
+     "hp_price_summer": 0.1743,
+     "hc_price_winter": 0.2277,
+     "hp_price_winter": 0.2277
+    },
+    {
+     "power_kva": 21,
+     "subscription_price": 35.31,
+     "hc_price_summer": 0.1743,
+     "hp_price_summer": 0.1743,
+     "hc_price_winter": 0.2277,
+     "hp_price_winter": 0.2277
+    },
+    {
+     "power_kva": 22,
+     "subscription_price": 36.58,
+     "hc_price_summer": 0.1743,
+     "hp_price_summer": 0.1743,
+     "hc_price_winter": 0.2277,
+     "hp_price_winter": 0.2277
+    },
+    {
+     "power_kva": 23,
+     "subscription_price": 37.86,
+     "hc_price_summer": 0.1743,
+     "hp_price_summer": 0.1743,
+     "hc_price_winter": 0.2277,
+     "hp_price_winter": 0.2277
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 39.14,
+     "hc_price_summer": 0.1743,
+     "hp_price_summer": 0.1743,
+     "hc_price_winter": 0.2277,
+     "hp_price_winter": 0.2277
+    },
+    {
+     "power_kva": 25,
+     "subscription_price": 40.14,
+     "hc_price_summer": 0.1743,
+     "hp_price_summer": 0.1743,
+     "hc_price_winter": 0.2277,
+     "hp_price_winter": 0.2277
+    },
+    {
+     "power_kva": 26,
+     "subscription_price": 41.42,
+     "hc_price_summer": 0.1743,
+     "hp_price_summer": 0.1743,
+     "hc_price_winter": 0.2277,
+     "hp_price_winter": 0.2277
+    },
+    {
+     "power_kva": 27,
+     "subscription_price": 42.68,
+     "hc_price_summer": 0.1743,
+     "hp_price_summer": 0.1743,
+     "hc_price_winter": 0.2277,
+     "hp_price_winter": 0.2277
+    },
+    {
+     "power_kva": 28,
+     "subscription_price": 43.94,
+     "hc_price_summer": 0.1743,
+     "hp_price_summer": 0.1743,
+     "hc_price_winter": 0.2277,
+     "hp_price_winter": 0.2277
+    },
+    {
+     "power_kva": 29,
+     "subscription_price": 45.21,
+     "hc_price_summer": 0.1743,
+     "hp_price_summer": 0.1743,
+     "hc_price_winter": 0.2277,
+     "hp_price_winter": 0.2277
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 46.47,
+     "hc_price_summer": 0.1743,
+     "hp_price_summer": 0.1743,
+     "hc_price_winter": 0.2277,
+     "hp_price_winter": 0.2277
+    },
+    {
+     "power_kva": 31,
+     "subscription_price": 47.57,
+     "hc_price_summer": 0.1743,
+     "hp_price_summer": 0.1743,
+     "hc_price_winter": 0.2277,
+     "hp_price_winter": 0.2277
+    },
+    {
+     "power_kva": 32,
+     "subscription_price": 48.83,
+     "hc_price_summer": 0.1743,
+     "hp_price_summer": 0.1743,
+     "hc_price_winter": 0.2277,
+     "hp_price_winter": 0.2277
+    },
+    {
+     "power_kva": 33,
+     "subscription_price": 50.09,
+     "hc_price_summer": 0.1743,
+     "hp_price_summer": 0.1743,
+     "hc_price_winter": 0.2277,
+     "hp_price_winter": 0.2277
+    },
+    {
+     "power_kva": 34,
+     "subscription_price": 51.36,
+     "hc_price_summer": 0.1743,
+     "hp_price_summer": 0.1743,
+     "hc_price_winter": 0.2277,
+     "hp_price_winter": 0.2277
+    },
+    {
+     "power_kva": 35,
+     "subscription_price": 52.62,
+     "hc_price_summer": 0.1743,
+     "hp_price_summer": 0.1743,
+     "hc_price_winter": 0.2277,
+     "hp_price_winter": 0.2277
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 53.88,
+     "hc_price_summer": 0.1743,
+     "hp_price_summer": 0.1743,
+     "hc_price_winter": 0.2277,
+     "hp_price_winter": 0.2277
+    }
+   ]
+  },
+  {
+   "offer_name": "Eco Fixe HPHC",
+   "offer_type": "SEASONAL",
+   "valid_from": "2026-08-12",
+   "offer_url": "https://a.storyblok.com/f/151412/x/f9e6edf063/grille-tarifaire-eco-fixe-aout-26-base.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 1,
+     "subscription_price": 9.71,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1626,
+     "hp_price_winter": 0.2195
+    },
+    {
+     "power_kva": 2,
+     "subscription_price": 10.92,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1626,
+     "hp_price_winter": 0.2195
+    },
+    {
+     "power_kva": 3,
+     "subscription_price": 12.13,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1626,
+     "hp_price_winter": 0.2195
+    },
+    {
+     "power_kva": 4,
+     "subscription_price": 13.4,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1626,
+     "hp_price_winter": 0.2195
+    },
+    {
+     "power_kva": 5,
+     "subscription_price": 14.64,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1626,
+     "hp_price_winter": 0.2195
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 15.86,
+     "hc_price_summer": 0.1344,
+     "hp_price_summer": 0.1787,
+     "hc_price_winter": 0.1773,
+     "hp_price_winter": 0.2409
+    },
+    {
+     "power_kva": 7,
+     "subscription_price": 17.35,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1809,
+     "hp_price_winter": 0.2461
+    },
+    {
+     "power_kva": 8,
+     "subscription_price": 18.62,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1809,
+     "hp_price_winter": 0.2461
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.88,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1809,
+     "hp_price_winter": 0.2461
+    },
+    {
+     "power_kva": 10,
+     "subscription_price": 21.22,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1809,
+     "hp_price_winter": 0.2461
+    },
+    {
+     "power_kva": 11,
+     "subscription_price": 22.49,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1809,
+     "hp_price_winter": 0.2461
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.76,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1809,
+     "hp_price_winter": 0.2461
+    },
+    {
+     "power_kva": 13,
+     "subscription_price": 24.88,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1809,
+     "hp_price_winter": 0.2461
+    },
+    {
+     "power_kva": 14,
+     "subscription_price": 26.14,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1809,
+     "hp_price_winter": 0.2461
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.4,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1809,
+     "hp_price_winter": 0.2461
+    },
+    {
+     "power_kva": 16,
+     "subscription_price": 28.63,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1809,
+     "hp_price_winter": 0.2461
+    },
+    {
+     "power_kva": 17,
+     "subscription_price": 29.89,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1809,
+     "hp_price_winter": 0.2461
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 31.14,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1809,
+     "hp_price_winter": 0.2461
+    },
+    {
+     "power_kva": 19,
+     "subscription_price": 32.75,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1809,
+     "hp_price_winter": 0.2461
+    },
+    {
+     "power_kva": 20,
+     "subscription_price": 34.03,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1809,
+     "hp_price_winter": 0.2461
+    },
+    {
+     "power_kva": 21,
+     "subscription_price": 35.31,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1809,
+     "hp_price_winter": 0.2461
+    },
+    {
+     "power_kva": 22,
+     "subscription_price": 36.58,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1809,
+     "hp_price_winter": 0.2461
+    },
+    {
+     "power_kva": 23,
+     "subscription_price": 37.86,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1809,
+     "hp_price_winter": 0.2461
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 39.14,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1809,
+     "hp_price_winter": 0.2461
+    },
+    {
+     "power_kva": 25,
+     "subscription_price": 40.14,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1809,
+     "hp_price_winter": 0.2461
+    },
+    {
+     "power_kva": 26,
+     "subscription_price": 41.42,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1809,
+     "hp_price_winter": 0.2461
+    },
+    {
+     "power_kva": 27,
+     "subscription_price": 42.68,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1809,
+     "hp_price_winter": 0.2461
+    },
+    {
+     "power_kva": 28,
+     "subscription_price": 43.94,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1809,
+     "hp_price_winter": 0.2461
+    },
+    {
+     "power_kva": 29,
+     "subscription_price": 45.21,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1809,
+     "hp_price_winter": 0.2461
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 46.47,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1809,
+     "hp_price_winter": 0.2461
+    },
+    {
+     "power_kva": 31,
+     "subscription_price": 47.57,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1809,
+     "hp_price_winter": 0.2461
+    },
+    {
+     "power_kva": 32,
+     "subscription_price": 48.83,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1809,
+     "hp_price_winter": 0.2461
+    },
+    {
+     "power_kva": 33,
+     "subscription_price": 50.09,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1809,
+     "hp_price_winter": 0.2461
+    },
+    {
+     "power_kva": 34,
+     "subscription_price": 51.36,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1809,
+     "hp_price_winter": 0.2461
+    },
+    {
+     "power_kva": 35,
+     "subscription_price": 52.62,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1809,
+     "hp_price_winter": 0.2461
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 53.88,
+     "hc_price_summer": 0.1405,
+     "hp_price_summer": 0.1876,
+     "hc_price_winter": 0.1809,
+     "hp_price_winter": 0.2461
+    }
+   ]
+  },
+  {
+   "offer_name": "Eco-conso Fixe",
+   "offer_type": "BASE",
+   "valid_from": "2026-02-06",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 12.03,
+     "base_price": 0.1862
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 15.65,
+     "base_price": 0.1862
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.56,
+     "base_price": 0.1849
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.32,
+     "base_price": 0.1849
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 26.84,
+     "base_price": 0.1849
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 30.49,
+     "base_price": 0.1849
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 38.24,
+     "base_price": 0.1849
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 45.37,
+     "base_price": 0.1849
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 53.06,
+     "base_price": 0.1849
+    }
+   ]
+  },
+  {
+   "offer_name": "Eco-conso Fixe",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-02-06",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 12.05,
+     "hc_price": 0.1519,
+     "hp_price": 0.1979
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 15.65,
+     "hc_price": 0.1519,
+     "hp_price": 0.1979
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.83,
+     "hc_price": 0.1519,
+     "hp_price": 0.1979
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.68,
+     "hc_price": 0.1519,
+     "hp_price": 0.1979
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.3,
+     "hc_price": 0.1519,
+     "hp_price": 0.1979
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 31.03,
+     "hc_price": 0.1519,
+     "hp_price": 0.1979
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 38.97,
+     "hc_price": 0.1519,
+     "hp_price": 0.1979
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 46.27,
+     "hc_price": 0.1519,
+     "hp_price": 0.1979
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 52.54,
+     "hc_price": 0.1519,
+     "hp_price": 0.1979
+    }
+   ]
+  },
+  {
+   "offer_name": "Intelligent Octopus",
+   "offer_type": "BASE",
+   "valid_from": "2026-02-06",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 12.13,
+     "base_price": 0.1968
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 15.86,
+     "base_price": 0.1968
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.88,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.76,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.4,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 31.14,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 39.14,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 46.47,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 54.41,
+     "base_price": 0.1953
+    }
+   ]
+  },
+  {
+   "offer_name": "Intelligent Octopus",
+   "offer_type": "BASE",
+   "valid_from": "2026-10-08",
+   "offer_url": "https://a.storyblok.com/f/151412/x/3e7eca3ef6/grille-tarifaire-octopus_go_fixe_aout26.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 1,
+     "subscription_price": 9.71,
+     "base_price": 0.1968
+    },
+    {
+     "power_kva": 2,
+     "subscription_price": 10.92,
+     "base_price": 0.1968
+    },
+    {
+     "power_kva": 4,
+     "subscription_price": 13.4,
+     "base_price": 0.1968
+    },
+    {
+     "power_kva": 5,
+     "subscription_price": 14.64,
+     "base_price": 0.1968
+    },
+    {
+     "power_kva": 7,
+     "subscription_price": 17.35,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 8,
+     "subscription_price": 18.62,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 10,
+     "subscription_price": 21.22,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 11,
+     "subscription_price": 22.49,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 13,
+     "subscription_price": 24.88,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 14,
+     "subscription_price": 26.14,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 16,
+     "subscription_price": 28.63,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 17,
+     "subscription_price": 29.89,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 19,
+     "subscription_price": 32.75,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 20,
+     "subscription_price": 34.03,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 21,
+     "subscription_price": 35.31,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 22,
+     "subscription_price": 36.58,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 23,
+     "subscription_price": 37.86,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 25,
+     "subscription_price": 40.14,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 26,
+     "subscription_price": 41.42,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 27,
+     "subscription_price": 42.68,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 28,
+     "subscription_price": 43.94,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 29,
+     "subscription_price": 45.21,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 31,
+     "subscription_price": 47.57,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 32,
+     "subscription_price": 48.83,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 33,
+     "subscription_price": 50.09,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 34,
+     "subscription_price": 51.36,
+     "base_price": 0.1953
+    },
+    {
+     "power_kva": 35,
+     "subscription_price": 52.62,
+     "base_price": 0.1953
+    }
+   ]
+  },
+  {
+   "offer_name": "Intelligent Octopus",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-02-06",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 15.86,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 20.16,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 24.13,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.86,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 31.7,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 39.88,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 47.4,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 53.88,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    }
+   ]
+  },
+  {
+   "offer_name": "Intelligent Octopus",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-10-08",
+   "offer_url": "https://a.storyblok.com/f/151412/x/3e7eca3ef6/grille-tarifaire-octopus_go_fixe_aout26.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 1,
+     "subscription_price": 9.71,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    },
+    {
+     "power_kva": 2,
+     "subscription_price": 10.92,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    },
+    {
+     "power_kva": 3,
+     "subscription_price": 12.13,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    },
+    {
+     "power_kva": 4,
+     "subscription_price": 13.4,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    },
+    {
+     "power_kva": 5,
+     "subscription_price": 14.64,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    },
+    {
+     "power_kva": 7,
+     "subscription_price": 17.35,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    },
+    {
+     "power_kva": 8,
+     "subscription_price": 18.62,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    },
+    {
+     "power_kva": 10,
+     "subscription_price": 21.53,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    },
+    {
+     "power_kva": 11,
+     "subscription_price": 22.83,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    },
+    {
+     "power_kva": 13,
+     "subscription_price": 25.28,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    },
+    {
+     "power_kva": 14,
+     "subscription_price": 26.57,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    },
+    {
+     "power_kva": 16,
+     "subscription_price": 29.13,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    },
+    {
+     "power_kva": 17,
+     "subscription_price": 30.42,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    },
+    {
+     "power_kva": 19,
+     "subscription_price": 33.34,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    },
+    {
+     "power_kva": 20,
+     "subscription_price": 34.66,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    },
+    {
+     "power_kva": 21,
+     "subscription_price": 35.96,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    },
+    {
+     "power_kva": 22,
+     "subscription_price": 37.26,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    },
+    {
+     "power_kva": 23,
+     "subscription_price": 38.58,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    },
+    {
+     "power_kva": 25,
+     "subscription_price": 40.92,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    },
+    {
+     "power_kva": 26,
+     "subscription_price": 42.22,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    },
+    {
+     "power_kva": 27,
+     "subscription_price": 43.52,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    },
+    {
+     "power_kva": 28,
+     "subscription_price": 44.81,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    },
+    {
+     "power_kva": 29,
+     "subscription_price": 46.11,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    },
+    {
+     "power_kva": 31,
+     "subscription_price": 48.54,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    },
+    {
+     "power_kva": 32,
+     "subscription_price": 49.83,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    },
+    {
+     "power_kva": 33,
+     "subscription_price": 51.12,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    },
+    {
+     "power_kva": 34,
+     "subscription_price": 52.41,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    },
+    {
+     "power_kva": 35,
+     "subscription_price": 53.7,
+     "hc_price": 0.1565,
+     "hp_price": 0.2106
+    }
+   ]
+  },
+  {
+   "offer_name": "Octopus Drive Pack",
+   "offer_type": "BASE",
+   "valid_from": "2026-02-06",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 12.03,
+     "base_price": 0.1909
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 15.65,
+     "base_price": 0.1909
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.56,
+     "base_price": 0.1895
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.32,
+     "base_price": 0.1895
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 26.84,
+     "base_price": 0.1895
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 30.49,
+     "base_price": 0.1895
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 38.24,
+     "base_price": 0.1895
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 45.37,
+     "base_price": 0.1895
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 53.06,
+     "base_price": 0.1895
+    }
+   ]
+  },
+  {
+   "offer_name": "Octopus Drive Pack",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-02-06",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 12.05,
+     "hc_price": 0.1555,
+     "hp_price": 0.2031
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 15.65,
+     "hc_price": 0.1555,
+     "hp_price": 0.2031
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.83,
+     "hc_price": 0.1555,
+     "hp_price": 0.2031
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.68,
+     "hc_price": 0.1555,
+     "hp_price": 0.2031
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.3,
+     "hc_price": 0.1555,
+     "hp_price": 0.2031
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 31.03,
+     "hc_price": 0.1555,
+     "hp_price": 0.2031
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 38.97,
+     "hc_price": 0.1555,
+     "hp_price": 0.2031
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 46.27,
+     "hc_price": 0.1555,
+     "hp_price": 0.2031
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 52.54,
+     "hc_price": 0.1555,
+     "hp_price": 0.2031
+    }
+   ]
+  },
+  {
+   "offer_name": "Octopus Go",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-02-06",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 15.86,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 20.16,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 24.13,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.86,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 31.7,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 39.88,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 47.4,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 53.88,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    }
+   ]
+  },
+  {
+   "offer_name": "Octopus Go",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-10-08",
+   "offer_url": "https://a.storyblok.com/f/151412/x/3e7eca3ef6/grille-tarifaire-octopus_go_fixe_aout26.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 1,
+     "subscription_price": 9.71,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    },
+    {
+     "power_kva": 2,
+     "subscription_price": 10.92,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    },
+    {
+     "power_kva": 3,
+     "subscription_price": 12.13,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    },
+    {
+     "power_kva": 4,
+     "subscription_price": 13.4,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    },
+    {
+     "power_kva": 5,
+     "subscription_price": 14.64,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    },
+    {
+     "power_kva": 7,
+     "subscription_price": 17.35,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    },
+    {
+     "power_kva": 8,
+     "subscription_price": 18.62,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    },
+    {
+     "power_kva": 10,
+     "subscription_price": 21.53,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    },
+    {
+     "power_kva": 11,
+     "subscription_price": 22.83,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    },
+    {
+     "power_kva": 13,
+     "subscription_price": 25.28,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    },
+    {
+     "power_kva": 14,
+     "subscription_price": 26.57,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    },
+    {
+     "power_kva": 16,
+     "subscription_price": 29.13,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    },
+    {
+     "power_kva": 17,
+     "subscription_price": 30.42,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    },
+    {
+     "power_kva": 19,
+     "subscription_price": 33.34,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    },
+    {
+     "power_kva": 20,
+     "subscription_price": 34.66,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    },
+    {
+     "power_kva": 21,
+     "subscription_price": 35.96,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    },
+    {
+     "power_kva": 22,
+     "subscription_price": 37.26,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    },
+    {
+     "power_kva": 23,
+     "subscription_price": 38.58,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    },
+    {
+     "power_kva": 25,
+     "subscription_price": 40.92,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    },
+    {
+     "power_kva": 26,
+     "subscription_price": 42.22,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    },
+    {
+     "power_kva": 27,
+     "subscription_price": 43.52,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    },
+    {
+     "power_kva": 28,
+     "subscription_price": 44.81,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    },
+    {
+     "power_kva": 29,
+     "subscription_price": 46.11,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    },
+    {
+     "power_kva": 31,
+     "subscription_price": 48.54,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    },
+    {
+     "power_kva": 32,
+     "subscription_price": 49.83,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    },
+    {
+     "power_kva": 33,
+     "subscription_price": 51.12,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    },
+    {
+     "power_kva": 34,
+     "subscription_price": 52.41,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    },
+    {
+     "power_kva": 35,
+     "subscription_price": 53.7,
+     "hc_price": 0.1335,
+     "hp_price": 0.2302
+    }
+   ]
+  },
+  {
+   "offer_name": "UFC 2025",
+   "offer_type": "BASE",
+   "valid_from": "2026-02-06",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 11.72,
+     "base_price": 0.1616
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 15.45,
+     "base_price": 0.1616
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.38,
+     "base_price": 0.1616
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.3,
+     "base_price": 0.1616
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.04,
+     "base_price": 0.1616
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 30.74,
+     "base_price": 0.1616
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 38.75,
+     "base_price": 0.1616
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 46.4,
+     "base_price": 0.1616
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 55.0,
+     "base_price": 0.1616
+    }
+   ]
+  },
+  {
+   "offer_name": "UFC 2025",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-02-06",
+   "valid_until": "2026-02-06",
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 11.83,
+     "hc_price": 0.1365,
+     "hp_price": 0.1717
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 15.73,
+     "hc_price": 0.1365,
+     "hp_price": 0.1717
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 20.19,
+     "hc_price": 0.1365,
+     "hp_price": 0.1717
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 24.26,
+     "hc_price": 0.1365,
+     "hp_price": 0.1717
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 28.13,
+     "hc_price": 0.1365,
+     "hp_price": 0.1717
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 32.11,
+     "hc_price": 0.1365,
+     "hp_price": 0.1717
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 40.5,
+     "hc_price": 0.1365,
+     "hp_price": 0.1717
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 48.3,
+     "hc_price": 0.1365,
+     "hp_price": 0.1717
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 54.57,
+     "hc_price": 0.1365,
+     "hp_price": 0.1717
+    }
+   ]
+  }
+ ]
+}

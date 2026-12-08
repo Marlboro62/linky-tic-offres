@@ -1,0 +1,445 @@
+{
+ "provider_name": "Mint Énergie",
+ "data_source": "Amorçage depuis le catalogue communautaire public de MyElectricalData (myelectricaldata.fr)",
+ "extraction_date": "2026-12-08",
+ "offers": [
+  {
+   "offer_name": "Classic & Green",
+   "offer_type": "BASE",
+   "valid_from": "2026-02-01",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 13.04,
+     "base_price": 0.1963
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 15.29,
+     "base_price": 0.1963
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 16.35,
+     "base_price": 0.1963
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 21.0,
+     "base_price": 0.1963
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 24.46,
+     "base_price": 0.1963
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 27.91,
+     "base_price": 0.1963
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 36.02,
+     "base_price": 0.1963
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 43.53,
+     "base_price": 0.1963
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 50.44,
+     "base_price": 0.1963
+    }
+   ]
+  },
+  {
+   "offer_name": "Classic & Green",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-02-01",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 15.47,
+     "hc_price": 0.1646,
+     "hp_price": 0.2091
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 16.62,
+     "hc_price": 0.1646,
+     "hp_price": 0.2091
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 21.36,
+     "hc_price": 0.1646,
+     "hp_price": 0.2091
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 24.91,
+     "hc_price": 0.1646,
+     "hp_price": 0.2091
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 28.45,
+     "hc_price": 0.1646,
+     "hp_price": 0.2091
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 36.75,
+     "hc_price": 0.1646,
+     "hp_price": 0.2091
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 44.44,
+     "hc_price": 0.1646,
+     "hp_price": 0.2091
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 51.53,
+     "hc_price": 0.1646,
+     "hp_price": 0.2091
+    }
+   ]
+  },
+  {
+   "offer_name": "Online & Green",
+   "offer_type": "BASE",
+   "valid_from": "2026-02-01",
+   "valid_until": "2026-07-31",
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 12.03,
+     "base_price": 0.1767
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 15.65,
+     "base_price": 0.1767
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.56,
+     "base_price": 0.1755
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.32,
+     "base_price": 0.1755
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 26.85,
+     "base_price": 0.1755
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 30.49,
+     "base_price": 0.1755
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 38.24,
+     "base_price": 0.1755
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 45.37,
+     "base_price": 0.1755
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 52.54,
+     "base_price": 0.1755
+    }
+   ]
+  },
+  {
+   "offer_name": "Online & Green",
+   "offer_type": "BASE",
+   "valid_from": "2026-08-01",
+   "offer_url": "https://doc.mint-energie.com/MintEnergie/MINT_ENERGIE_Fiche_Tarifs_21912_ONLINE_GREEN.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 12.13,
+     "base_price": 0.1821
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 15.86,
+     "base_price": 0.1821
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.88,
+     "base_price": 0.1807
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.76,
+     "base_price": 0.1807
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.4,
+     "base_price": 0.1807
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 31.14,
+     "base_price": 0.1807
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 39.14,
+     "base_price": 0.1807
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 46.47,
+     "base_price": 0.1807
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 53.88,
+     "base_price": 0.1807
+    }
+   ]
+  },
+  {
+   "offer_name": "Online & Green",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-02-01",
+   "valid_until": "2026-07-31",
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 15.83,
+     "hc_price": 0.1446,
+     "hp_price": 0.1878
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.83,
+     "hc_price": 0.1446,
+     "hp_price": 0.1878
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.68,
+     "hc_price": 0.1446,
+     "hp_price": 0.1878
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.3,
+     "hc_price": 0.1446,
+     "hp_price": 0.1878
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 31.03,
+     "hc_price": 0.1446,
+     "hp_price": 0.1878
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 38.97,
+     "hc_price": 0.1446,
+     "hp_price": 0.1878
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 46.27,
+     "hc_price": 0.1446,
+     "hp_price": 0.1878
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 53.63,
+     "hc_price": 0.1446,
+     "hp_price": 0.1878
+    }
+   ]
+  },
+  {
+   "offer_name": "Online & Green",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-08-01",
+   "offer_url": "https://doc.mint-energie.com/MintEnergie/MINT_ENERGIE_Fiche_Tarifs_21912_ONLINE_GREEN.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 16.05,
+     "hc_price": 0.1455,
+     "hp_price": 0.1947
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 20.16,
+     "hc_price": 0.1455,
+     "hp_price": 0.1947
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 24.13,
+     "hc_price": 0.1455,
+     "hp_price": 0.1947
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.86,
+     "hc_price": 0.1455,
+     "hp_price": 0.1947
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 31.7,
+     "hc_price": 0.1455,
+     "hp_price": 0.1947
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 39.88,
+     "hc_price": 0.1455,
+     "hp_price": 0.1947
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 47.4,
+     "hc_price": 0.1455,
+     "hp_price": 0.1947
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 54.99,
+     "hc_price": 0.1455,
+     "hp_price": 0.1947
+    }
+   ]
+  },
+  {
+   "offer_name": "Smart & Green",
+   "offer_type": "BASE",
+   "valid_from": "2026-02-01",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 14.24,
+     "base_price": 0.1963
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 16.49,
+     "base_price": 0.1963
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 17.55,
+     "base_price": 0.1963
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 22.2,
+     "base_price": 0.1963
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 25.66,
+     "base_price": 0.1963
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 29.11,
+     "base_price": 0.1963
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 37.22,
+     "base_price": 0.1963
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 44.73,
+     "base_price": 0.1963
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 51.64,
+     "base_price": 0.1963
+    }
+   ]
+  },
+  {
+   "offer_name": "Smart & Green",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-02-01",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 16.67,
+     "hc_price": 0.1646,
+     "hp_price": 0.2091
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 17.82,
+     "hc_price": 0.1646,
+     "hp_price": 0.2091
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 22.56,
+     "hc_price": 0.1646,
+     "hp_price": 0.2091
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 26.11,
+     "hc_price": 0.1646,
+     "hp_price": 0.2091
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 29.65,
+     "hc_price": 0.1646,
+     "hp_price": 0.2091
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 37.95,
+     "hc_price": 0.1646,
+     "hp_price": 0.2091
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 45.64,
+     "hc_price": 0.1646,
+     "hp_price": 0.2091
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 52.73,
+     "hc_price": 0.1646,
+     "hp_price": 0.2091
+    }
+   ]
+  }
+ ]
+}

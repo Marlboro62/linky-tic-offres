@@ -1,0 +1,403 @@
+{
+ "provider_name": "Engie",
+ "data_source": "Amorçage depuis le catalogue communautaire public de MyElectricalData (myelectricaldata.fr)",
+ "extraction_date": "2026-12-08",
+ "offers": [
+  {
+   "offer_name": "Elec Adapt 1 an",
+   "offer_type": "BASE",
+   "valid_from": "2026-08-01",
+   "offer_url": "https://particuliers.engie.fr/content/dam/pdf/fiches-descriptives/fiche-descriptive-elec-adapt.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 12.13,
+     "base_price": 0.22105
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 15.86,
+     "base_price": 0.22105
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.88,
+     "base_price": 0.21929
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.76,
+     "base_price": 0.21929
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.4,
+     "base_price": 0.21929
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 31.14,
+     "base_price": 0.21929
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 39.14,
+     "base_price": 0.21929
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 46.47,
+     "base_price": 0.21929
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 53.88,
+     "base_price": 0.21929
+    }
+   ]
+  },
+  {
+   "offer_name": "Elec Adapt 1 an",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-08-01",
+   "offer_url": "https://particuliers.engie.fr/content/dam/pdf/fiches-descriptives/fiche-descriptive-elec-adapt.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 15.86,
+     "hc_price": 0.1746,
+     "hp_price": 0.23704
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.88,
+     "hc_price": 0.1746,
+     "hp_price": 0.23704
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.76,
+     "hc_price": 0.1746,
+     "hp_price": 0.23704
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.4,
+     "hc_price": 0.1746,
+     "hp_price": 0.23704
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 31.14,
+     "hc_price": 0.1746,
+     "hp_price": 0.23704
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 39.14,
+     "hc_price": 0.1746,
+     "hp_price": 0.23704
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 46.47,
+     "hc_price": 0.1746,
+     "hp_price": 0.23704
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 53.88,
+     "hc_price": 0.1746,
+     "hp_price": 0.23704
+    }
+   ]
+  },
+  {
+   "offer_name": "Elec Référence 3 ans",
+   "offer_type": "BASE",
+   "valid_from": "2026-02-05",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 12.33,
+     "base_price": 0.22176
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 16.27,
+     "base_price": 0.22176
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 20.2,
+     "base_price": 0.22348
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 24.14,
+     "base_price": 0.22348
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 28.07,
+     "base_price": 0.22348
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 32.01,
+     "base_price": 0.22348
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 39.88,
+     "base_price": 0.22348
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 47.76,
+     "base_price": 0.22348
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 55.63,
+     "base_price": 0.22348
+    }
+   ]
+  },
+  {
+   "offer_name": "Elec Référence 3 ans",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-02-05",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 17.98,
+     "hc_price": 0.18706,
+     "hp_price": 0.22641
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 22.78,
+     "hc_price": 0.18706,
+     "hp_price": 0.22641
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 27.57,
+     "hc_price": 0.18706,
+     "hp_price": 0.22641
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 32.37,
+     "hc_price": 0.18706,
+     "hp_price": 0.22641
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 37.17,
+     "hc_price": 0.18706,
+     "hp_price": 0.22641
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 46.76,
+     "hc_price": 0.18706,
+     "hp_price": 0.22641
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 56.35,
+     "hc_price": 0.18706,
+     "hp_price": 0.22641
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 65.94,
+     "hc_price": 0.18706,
+     "hp_price": 0.22641
+    }
+   ]
+  },
+  {
+   "offer_name": "Elec'Car 1 an",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-02-05",
+   "valid_until": "2026-09-30",
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 15.96,
+     "hc_price": 0.1451,
+     "hp_price": 0.2531
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 20.46,
+     "hc_price": 0.1451,
+     "hp_price": 0.2531
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 24.83,
+     "hc_price": 0.1451,
+     "hp_price": 0.2531
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 29.0,
+     "hc_price": 0.1451,
+     "hp_price": 0.2531
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 33.27,
+     "hc_price": 0.1451,
+     "hp_price": 0.2531
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 42.25,
+     "hc_price": 0.1451,
+     "hp_price": 0.2531
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 50.65,
+     "hc_price": 0.1451,
+     "hp_price": 0.2531
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 59.1,
+     "hc_price": 0.1451,
+     "hp_price": 0.2531
+    }
+   ]
+  },
+  {
+   "offer_name": "Elec'Car 1 an",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-10-01",
+   "offer_url": "https://particuliers.engie.fr/content/dam/pdf/fiches-descriptives/fiche_descriptive_eleccar_1_an.pdf",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 16.18,
+     "hc_price": 0.14671,
+     "hp_price": 0.25668
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 20.35,
+     "hc_price": 0.14671,
+     "hp_price": 0.25668
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 24.39,
+     "hc_price": 0.14671,
+     "hp_price": 0.25668
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 28.18,
+     "hc_price": 0.14671,
+     "hp_price": 0.25668
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 32.08,
+     "hc_price": 0.14671,
+     "hp_price": 0.25668
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 40.39,
+     "hc_price": 0.14671,
+     "hp_price": 0.25668
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 48.04,
+     "hc_price": 0.14671,
+     "hp_price": 0.25668
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 55.76,
+     "hc_price": 0.14671,
+     "hp_price": 0.25668
+    }
+   ]
+  },
+  {
+   "offer_name": "Happy Week-end",
+   "offer_type": "BASE_WEEKEND",
+   "valid_from": "2026-10-29",
+   "offer_url": "https://particuliers.engie.fr/electricite/happy-week-end.html",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 3,
+     "subscription_price": 12.17,
+     "base_price": 0.23354,
+     "base_price_weekend": 0.1745
+    },
+    {
+     "power_kva": 6,
+     "subscription_price": 15.95,
+     "base_price": 0.23354,
+     "base_price_weekend": 0.1745
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 20.02,
+     "base_price": 0.23354,
+     "base_price_weekend": 0.1745
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.94,
+     "base_price": 0.23354,
+     "base_price_weekend": 0.1745
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.62,
+     "base_price": 0.23354,
+     "base_price_weekend": 0.1745
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 31.41,
+     "base_price": 0.23354,
+     "base_price_weekend": 0.1745
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 39.49,
+     "base_price": 0.23354,
+     "base_price_weekend": 0.1745
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 46.92,
+     "base_price": 0.23354,
+     "base_price_weekend": 0.1745
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 54.41,
+     "base_price": 0.23354,
+     "base_price_weekend": 0.1745
+    }
+   ]
+  }
+ ]
+}
