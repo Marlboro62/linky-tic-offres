@@ -52,6 +52,7 @@ Les règles communes à tous les types :
 - tous les prix sont TTC, en €/kWh, avec 6 décimales ;
 - l'abonnement `subscription_price` est TTC, en €/mois ;
 - une grille est identifiée par son nom, son type et sa date de début `valid_from`. Une nouvelle grille ferme la précédente la veille de son début.
+- une contribution ne retire jamais une puissance : une grille qui en omet reprend celles de la grille existante avec leurs prix, car les clients existants les paient encore. Pour retirer une offre entière, on la renvoie avec `"deprecated": true` et sa `valid_until`.
 
 ## Contribuer
 

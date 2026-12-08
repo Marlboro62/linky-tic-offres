@@ -15,7 +15,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from catalogue_offres import comparer, extraire_json, fusionner, slug, valider  # noqa: E402
+from catalogue_offres import avertissements_fusion, comparer, extraire_json, fusionner, slug, valider  # noqa: E402
 
 RACINE = Path(__file__).resolve().parent.parent
 ETATS = {"nouvelle": "🆕 nouvelle grille", "mise_a_jour": "✏️ mise à jour", "identique": "= identique", "fin": "⛔ fin de validité"}
@@ -44,8 +44,10 @@ def rapport(corps: str) -> tuple[bool, str, dict | None]:
         if existant is None:
             lignes += ["🆕 Nouveau fournisseur dans le catalogue.", ""]
         lignes += ["| Offre | Début | Fin | Puissances | Effet |", "|---|---|---|---|---|"]
-        for d in comparer(existant, data):
+        differences = comparer(existant, data)
+        for d in differences:
             lignes.append(f"| {d['offre']} | {d['valid_from'] or '—'} | {d['valid_until'] or '—'} | {d['puissances']} | {ETATS[d['etat']]} |")
+        avert = avertissements_fusion(differences) + avert
     if avert:
         lignes += ["", "⚠️ **Avertissements**", ""] + [f"- {a}" for a in avert[:50]]
     lignes += ["", "_Un modérateur relit les prix avec la source, puis ajoute l'étiquette `validé` : une branche est alors préparée automatiquement._"]

@@ -151,7 +151,30 @@ def valider(fichier: Any, *, fournisseur_attendu: str | None = None) -> tuple[li
                            ("tempo_white_hc", "tempo_white_hp"), ("tempo_red_hc", "tempo_red_hp")):
                 if isinstance(v.get(hc), (int, float)) and isinstance(v.get(hp), (int, float)) and v[hc] > v[hp]:
                     avert.append(f"{ov} : {hc} plus cher que {hp} (colonnes inversées ?)")
+        avert += _incoherences(ou, [v for v in variantes if isinstance(v, dict)], TYPES[t])
     return err, avert
+
+
+def _incoherences(ou: str, variantes: list[dict], champs: tuple[str, ...]) -> list[str]:
+    """Erreurs de recopie probables : un prix différent sur une seule puissance alors qu'au moins trois autres
+    partagent la même valeur ; un abonnement qui baisse quand la puissance augmente."""
+    avert = []
+    for champ in champs:
+        valeurs = [(v.get("power_kva"), v.get(champ)) for v in variantes if isinstance(v.get(champ), (int, float))]
+        comptes: dict = {}
+        for _, p in valeurs:
+            comptes[p] = comptes.get(p, 0) + 1
+        if len(comptes) >= 2 and max(comptes.values()) >= 3:
+            majoritaire = max(comptes, key=comptes.get)
+            for kva, p in valeurs:
+                if comptes[p] == 1:
+                    avert.append(f"{ou}, {kva} kVA : {champ} = {p}, alors que {comptes[majoritaire]} puissances ont {majoritaire} (erreur de recopie ?)")
+    abos = sorted((v.get("power_kva"), v.get("subscription_price")) for v in variantes
+                  if isinstance(v.get("power_kva"), (int, float)) and isinstance(v.get("subscription_price"), (int, float)))
+    for (k1, a1), (k2, a2) in zip(abos, abos[1:]):
+        if a2 < a1:
+            avert.append(f"{ou} : abonnement plus bas à {k2} kVA ({a2}) qu'à {k1} kVA ({a1})")
+    return avert
 
 
 def normaliser_offre(o: dict) -> dict:
@@ -176,32 +199,77 @@ def trier_offres(offres: list[dict]) -> list[dict]:
     return sorted(offres, key=lambda o: (o["offer_name"].casefold(), o["offer_type"], o.get("valid_from") or ""))
 
 
+def _meme_offre(a: dict, o: dict) -> bool:
+    return a["offer_name"].casefold() == str(o["offer_name"]).strip().casefold() and a["offer_type"] == o["offer_type"]
+
+
+def reference(offres: list[dict], o: dict) -> dict | None:
+    """Grille existante que la grille `o` remplace (même début) ou prolonge (grille ouverte précédente)."""
+    k = cle_offre(o)
+    for a in offres:
+        if cle_offre(a) == k:
+            return a
+    if o.get("valid_from"):
+        avant = [a for a in offres if _meme_offre(a, o) and (a.get("valid_from") or "") < o["valid_from"]
+                 and (not a.get("valid_until") or a["valid_until"] >= o["valid_from"])]
+        if avant:
+            return max(avant, key=lambda a: a.get("valid_from") or "")
+    return None
+
+
+def completer(o: dict, ref: dict | None) -> tuple[dict, list[int]]:
+    """La grille `o`, complétée des puissances de `ref` qu'elle ne donne pas (prix inchangés).
+
+    Une contribution ne retire jamais une puissance : des clients existants la paient encore, même si elle n'est
+    plus proposée à la souscription. Retirer une offre entière passe par "deprecated"."""
+    if not ref or not o.get("power_variants"):
+        return o, []
+    donnees = {v.get("power_kva") for v in o["power_variants"] if isinstance(v, dict)}
+    absentes = [v for v in ref.get("power_variants", []) if v["power_kva"] not in donnees]
+    if not absentes:
+        return o, []
+    return {**o, "power_variants": [*o["power_variants"], *copy.deepcopy(absentes)]}, sorted(v["power_kva"] for v in absentes)
+
+
 def comparer(existant: dict | None, contribution: dict) -> list[dict]:
-    """Ce que la contribution change : une ligne par offre (nouvelle, mise_a_jour, identique, fin)."""
-    actuelles = {cle_offre(o): o for o in (existant or {}).get("offers", [])}
+    """Ce que la contribution change : une ligne par offre (nouvelle, mise_a_jour, identique, fin),
+    avec les puissances absentes de la contribution qui seront reprises de la grille existante."""
+    actuelles = list((existant or {}).get("offers", []))
     resultat = []
     for o in contribution.get("offers", []):
-        k = cle_offre(o)
-        a = actuelles.get(k)
         libelle = f"{o.get('offer_name')} ({LIBELLES_TYPES.get(o.get('offer_type'), o.get('offer_type'))})"
+        ref = reference(actuelles, o) if o.get("offer_type") in TYPES else None
+        complete, reprises = completer(o, ref)
+        meme_debut = ref is not None and cle_offre(ref) == cle_offre(o)
         if o.get("deprecated") and not o.get("power_variants"):
             etat = "fin"
-        elif a is None:
+        elif not meme_debut:
             etat = "nouvelle"
-        elif normaliser_offre(a) == normaliser_offre(o):
+        elif normaliser_offre(ref)["power_variants"] == normaliser_offre(complete)["power_variants"] and (
+                not o.get("valid_until") or o.get("valid_until") == ref.get("valid_until")):
+            # mêmes puissances et mêmes prix : un simple « warning » ou commentaire ne change rien au calcul
             etat = "identique"
         else:
             etat = "mise_a_jour"
         resultat.append({"offre": libelle, "valid_from": o.get("valid_from"), "valid_until": o.get("valid_until"),
-                         "puissances": len(o.get("power_variants") or []), "etat": etat})
+                         "puissances": len(o.get("power_variants") or []), "etat": etat, "puissances_reprises": reprises,
+                         "reference": (ref.get("valid_from") or "origine") if ref else None})
     return resultat
+
+
+def avertissements_fusion(differences: list[dict]) -> list[str]:
+    return [f"{d['offre']} : {len(d['puissances_reprises'])} puissance(s) absente(s) ({', '.join(map(str, d['puissances_reprises']))} kVA), "
+            f"reprise(s) de la grille du {d['reference']} avec leurs prix actuels"
+            for d in differences if d.get("puissances_reprises")]
 
 
 def fusionner(existant: dict | None, contribution: dict) -> dict:
     """Applique une contribution validée au fichier du fournisseur.
 
-    - grille nouvelle (nom + type + valid_from inconnus) : ajoutée ;
-    - grille connue : remplacée ;
+    - grille nouvelle (nom + type + valid_from inconnus) : ajoutée ; elle ferme la grille ouverte précédente
+      la veille de son début ;
+    - grille connue (même début) : remplacée ;
+    - dans les deux cas, les puissances absentes de la contribution sont reprises de la grille existante ;
     - offre « deprecated » sans variantes : la grille ouverte de même nom et type reçoit sa valid_until.
     """
     res = copy.deepcopy(existant) if existant else {"provider_name": contribution["provider_name"], "offers": []}
@@ -209,15 +277,14 @@ def fusionner(existant: dict | None, contribution: dict) -> dict:
     for o in contribution.get("offers", []):
         if o.get("deprecated") and not o.get("power_variants"):
             for a in offres.values():
-                if a["offer_name"].casefold() == str(o["offer_name"]).strip().casefold() and a["offer_type"] == o["offer_type"] and not a.get("valid_until"):
+                if _meme_offre(a, o) and not a.get("valid_until"):
                     a["valid_until"] = o.get("valid_until") or date.today().isoformat()
                     a["deprecated"] = True
             continue
-        # Une nouvelle grille ferme la précédente grille ouverte de la même offre, la veille de son début
+        o, _ = completer(o, reference(list(offres.values()), o))
         if o.get("valid_from"):
             for a in offres.values():
-                if (a["offer_name"].casefold() == str(o["offer_name"]).strip().casefold() and a["offer_type"] == o["offer_type"]
-                        and not a.get("valid_until") and (a.get("valid_from") or "") < o["valid_from"]):
+                if _meme_offre(a, o) and not a.get("valid_until") and (a.get("valid_from") or "") < o["valid_from"]:
                     a["valid_until"] = date.fromordinal(date.fromisoformat(o["valid_from"]).toordinal() - 1).isoformat()
         offres[cle_offre(o)] = normaliser_offre(o)
     res["offers"] = trier_offres([normaliser_offre(o) for o in offres.values()])

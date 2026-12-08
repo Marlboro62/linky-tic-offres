@@ -5,7 +5,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "outils"))
 
-from catalogue_offres import assembler, comparer, extraire_json, fusionner, grilles, slug, valider  # noqa: E402
+from catalogue_offres import assembler, avertissements_fusion, comparer, extraire_json, fusionner, grilles, slug, valider  # noqa: E402
 from contribution import rapport  # noqa: E402
 
 TEMPO_6 = {"power_kva": 6, "subscription_price": 15.8, "tempo_blue_hc": 0.1356, "tempo_blue_hp": 0.1654,
@@ -64,6 +64,51 @@ class Fusion(unittest.TestCase):
         g = grilles(cat, "edf", "tempo", "TEMPO", 6)
         self.assertEqual([x["tempo_red_hp"] for x in g], [0.7295, 0.75])
         self.assertEqual(grilles(cat, "EDF", "Tempo", "TEMPO", 9), [])
+
+
+def base(debut, puissances, prix=0.2001):
+    return {"offer_name": "Tarif Bleu", "offer_type": "BASE", "valid_from": debut, "valid_until": None,
+            "power_variants": [{"power_kva": k, "subscription_price": 10.0 + k, "base_price": prix} for k in puissances]}
+
+
+class PuissancesAbsentes(unittest.TestCase):
+    """Cas réel (Manus, 8/12/2026) : grille Tarif Bleu Base réduite à 3 et 6 kVA, « puissances en extinction »."""
+
+    TOUTES = [3, 6, 9, 12, 15, 18, 24, 30, 36]
+
+    def test_meme_debut_les_puissances_absentes_restent(self):
+        avant = edf(base("2026-08-01", self.TOUTES))
+        contribution = edf(base("2026-08-01", [3, 6]))
+        d = comparer(avant, contribution)[0]
+        self.assertEqual(d["etat"], "identique")  # mêmes prix : rien ne change une fois complétée
+        self.assertEqual(d["puissances_reprises"], [9, 12, 15, 18, 24, 30, 36])
+        self.assertIn("7 puissance(s) absente(s)", avertissements_fusion([d])[0])
+        apres = fusionner(avant, contribution)
+        self.assertEqual([v["power_kva"] for v in apres["offers"][0]["power_variants"]], self.TOUTES)
+
+    def test_nouvelle_grille_partielle_reprend_les_anciens_prix(self):
+        avant = edf(base("2026-02-01", self.TOUTES))
+        apres = fusionner(avant, edf(base("2026-08-01", [3, 6], prix=0.21)))
+        ancienne, nouvelle = apres["offers"]
+        self.assertEqual(ancienne["valid_until"], "2026-07-31")
+        prix = {v["power_kva"]: v["base_price"] for v in nouvelle["power_variants"]}
+        self.assertEqual(prix[3], 0.21)
+        self.assertEqual(prix[36], 0.2001)  # prix inchangé, reprise de la grille précédente
+        self.assertEqual(comparer(avant, edf(base("2026-08-01", [3, 6], prix=0.21)))[0]["etat"], "nouvelle")
+
+    def test_valeur_isolee_et_abonnement_qui_baisse(self):
+        o = base("2026-09-15", self.TOUTES, prix=0.1405)
+        o["power_variants"][5]["base_price"] = 0.1588  # 18 kVA : erreur de recopie (Zen Estival)
+        o["power_variants"][6]["subscription_price"] = 20.0  # 24 kVA moins cher que 18 kVA
+        err, avert = valider(edf(o))
+        self.assertEqual(err, [])
+        self.assertTrue(any("18 kVA : base_price = 0.1588" in a for a in avert), avert)
+        self.assertTrue(any("abonnement plus bas à 24 kVA" in a for a in avert), avert)
+        # paliers réels (3-6 kVA, puis 9-36 kVA) : pas d'avertissement
+        p = base("2026-08-01", self.TOUTES, prix=0.1909)
+        for v in p["power_variants"][:2]:
+            v["base_price"] = 0.1925
+        self.assertFalse([a for a in valider(edf(p))[1] if "recopie" in a])
 
 
 class Contribution(unittest.TestCase):
