@@ -42,6 +42,46 @@
    ]
   },
   {
+   "offer_name": "EJP",
+   "offer_type": "EJP",
+   "valid_from": "2026-08-01",
+   "warning": "Nouvelle grille tarifaire : abonnement, prix normal et prix de pointe diffèrent de la donnée connue. L’option EJP est en extinction et n’est plus disponible à la souscription. Prix TTC, abonnement mensuel.",
+   "source": "EJP : https://particulier.edf.fr/content/dam/2-Actifs/Documents/Offres/Grille_prix_EJP.pdf ; Vert Électrique Auto : https://particulier.edf.fr/content/dam/2-Actifs/Documents/Offres/grille-prix-vert-electrique-auto.pdf ; Vert Électrique Week-End (Base + WE et HC + WE) : https://particulier.edf.fr/content/dam/2-Actifs/Documents/Offres/grille-prix-vert-electrique-weekend.pdf (relevé du 2026-12-08)",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 9,
+     "subscription_price": 19.52,
+     "ejp_normal": 0.1789,
+     "ejp_peak": 0.4324
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.14,
+     "ejp_normal": 0.1789,
+     "ejp_peak": 0.4324
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 26.81,
+     "ejp_normal": 0.1789,
+     "ejp_peak": 0.4324
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 30.37,
+     "ejp_normal": 0.1789,
+     "ejp_peak": 0.4324
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 52.6,
+     "ejp_normal": 0.1789,
+     "ejp_peak": 0.4324
+    }
+   ]
+  },
+  {
    "offer_name": "Offre BASE",
    "offer_type": "BASE",
    "valid_from": "2026-08-01",
@@ -804,6 +844,196 @@
      "subscription_price": 53.88,
      "hc_price": 0.1543,
      "hp_price": 0.2206
+    }
+   ]
+  },
+  {
+   "offer_name": "Vert Électrique Auto",
+   "offer_type": "HC_HP",
+   "valid_from": "2026-09-15",
+   "warning": "Nouvelle offre absente de la base connue. Offre à prix de marché, compteur Linky requis selon les conditions EDF. Heures creuses spécifiques à la recharge (non standard). Prix TTC.",
+   "source": "EJP : https://particulier.edf.fr/content/dam/2-Actifs/Documents/Offres/Grille_prix_EJP.pdf ; Vert Électrique Auto : https://particulier.edf.fr/content/dam/2-Actifs/Documents/Offres/grille-prix-vert-electrique-auto.pdf ; Vert Électrique Week-End (Base + WE et HC + WE) : https://particulier.edf.fr/content/dam/2-Actifs/Documents/Offres/grille-prix-vert-electrique-weekend.pdf (relevé du 2026-12-08)",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 15.86,
+     "hc_price": 0.1386,
+     "hp_price": 0.2404
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.88,
+     "hc_price": 0.1386,
+     "hp_price": 0.2404
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.76,
+     "hc_price": 0.1386,
+     "hp_price": 0.2404
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.4,
+     "hc_price": 0.1386,
+     "hp_price": 0.2404
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 31.14,
+     "hc_price": 0.1386,
+     "hp_price": 0.2404
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 39.14,
+     "hc_price": 0.1386,
+     "hp_price": 0.2404
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 46.47,
+     "hc_price": 0.1386,
+     "hp_price": 0.2404
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 53.88,
+     "hc_price": 0.1386,
+     "hp_price": 0.2404
+    }
+   ]
+  },
+  {
+   "offer_name": "Vert Électrique Week-End",
+   "offer_type": "BASE_WEEKEND",
+   "valid_from": "2026-09-15",
+   "warning": "Nouvelle offre absente de la base connue. Option Week-End avec compteur Linky requis. Prix TTC.",
+   "source": "EJP : https://particulier.edf.fr/content/dam/2-Actifs/Documents/Offres/Grille_prix_EJP.pdf ; Vert Électrique Auto : https://particulier.edf.fr/content/dam/2-Actifs/Documents/Offres/grille-prix-vert-electrique-auto.pdf ; Vert Électrique Week-End (Base + WE et HC + WE) : https://particulier.edf.fr/content/dam/2-Actifs/Documents/Offres/grille-prix-vert-electrique-weekend.pdf (relevé du 2026-12-08)",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 15.86,
+     "base_price": 0.2171,
+     "base_price_weekend": 0.163
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.88,
+     "base_price": 0.2171,
+     "base_price_weekend": 0.163
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.76,
+     "base_price": 0.2171,
+     "base_price_weekend": 0.163
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.4,
+     "base_price": 0.2171,
+     "base_price_weekend": 0.163
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 31.14,
+     "base_price": 0.2171,
+     "base_price_weekend": 0.163
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 39.14,
+     "base_price": 0.2171,
+     "base_price_weekend": 0.163
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 46.47,
+     "base_price": 0.2171,
+     "base_price_weekend": 0.163
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 53.88,
+     "base_price": 0.2171,
+     "base_price_weekend": 0.163
+    }
+   ]
+  },
+  {
+   "offer_name": "Vert Électrique Week-End",
+   "offer_type": "HC_WEEKEND",
+   "valid_from": "2026-09-15",
+   "warning": "Nouvelle offre absente de la base connue. Option Heures Creuses + Week-End, compteur Linky requis. La grille officielle et Selectra indiquent des abonnements atypiques de 39,88 € à 24 kVA et 47,40 € à 30 kVA, contrairement aux paliers usuels d’autres grilles EDF ; cette divergence est conservée. Prix TTC.",
+   "source": "EJP : https://particulier.edf.fr/content/dam/2-Actifs/Documents/Offres/Grille_prix_EJP.pdf ; Vert Électrique Auto : https://particulier.edf.fr/content/dam/2-Actifs/Documents/Offres/grille-prix-vert-electrique-auto.pdf ; Vert Électrique Week-End (Base + WE et HC + WE) : https://particulier.edf.fr/content/dam/2-Actifs/Documents/Offres/grille-prix-vert-electrique-weekend.pdf (relevé du 2026-12-08)",
+   "valid_until": null,
+   "power_variants": [
+    {
+     "power_kva": 6,
+     "subscription_price": 15.86,
+     "hc_price": 0.1691,
+     "hp_price": 0.2259,
+     "hc_price_weekend": 0.1691,
+     "hp_price_weekend": 0.1691
+    },
+    {
+     "power_kva": 9,
+     "subscription_price": 19.88,
+     "hc_price": 0.1691,
+     "hp_price": 0.2259,
+     "hc_price_weekend": 0.1691,
+     "hp_price_weekend": 0.1691
+    },
+    {
+     "power_kva": 12,
+     "subscription_price": 23.76,
+     "hc_price": 0.1691,
+     "hp_price": 0.2259,
+     "hc_price_weekend": 0.1691,
+     "hp_price_weekend": 0.1691
+    },
+    {
+     "power_kva": 15,
+     "subscription_price": 27.4,
+     "hc_price": 0.1691,
+     "hp_price": 0.2259,
+     "hc_price_weekend": 0.1691,
+     "hp_price_weekend": 0.1691
+    },
+    {
+     "power_kva": 18,
+     "subscription_price": 31.14,
+     "hc_price": 0.1691,
+     "hp_price": 0.2259,
+     "hc_price_weekend": 0.1691,
+     "hp_price_weekend": 0.1691
+    },
+    {
+     "power_kva": 24,
+     "subscription_price": 39.88,
+     "hc_price": 0.1691,
+     "hp_price": 0.2259,
+     "hc_price_weekend": 0.1691,
+     "hp_price_weekend": 0.1691
+    },
+    {
+     "power_kva": 30,
+     "subscription_price": 47.4,
+     "hc_price": 0.1691,
+     "hp_price": 0.2259,
+     "hc_price_weekend": 0.1691,
+     "hp_price_weekend": 0.1691
+    },
+    {
+     "power_kva": 36,
+     "subscription_price": 53.88,
+     "hc_price": 0.1691,
+     "hp_price": 0.2259,
+     "hc_price_weekend": 0.1691,
+     "hp_price_weekend": 0.1691
     }
    ]
   },
