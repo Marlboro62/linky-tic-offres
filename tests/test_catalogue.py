@@ -135,6 +135,19 @@ class Sources(unittest.TestCase):
         self.assertEqual(neuf["data_source"], "https://edf.fr/grille.pdf")
 
 
+class Flex(unittest.TestCase):
+    def test_type_flex(self):
+        prix = {"flex_normal_hc": 0.1595, "flex_normal_hp": 0.2142, "flex_sobriete_hc": 0.2142, "flex_sobriete_hp": 0.7467,
+                "flex_bonus_hc": 0.1300, "flex_bonus_hp": 0.1595}
+        o = {"offer_name": "Zen Week-End - Option Flex", "offer_type": "FLEX", "valid_from": "2026-09-15", "valid_until": None,
+             "power_variants": [{"power_kva": 6, "subscription_price": 15.86, **prix}]}
+        self.assertEqual(valider(edf(o)), ([], []))
+        manque = {**o, "power_variants": [{"power_kva": 6, "subscription_price": 15.86, **{k: v for k, v in prix.items() if "bonus" not in k}}]}
+        self.assertTrue(any("flex_bonus_hc manquant" in e for e in valider(edf(manque))[0]))
+        inverse = {**o, "power_variants": [{"power_kva": 6, "subscription_price": 15.86, **prix, "flex_bonus_hc": 0.2}]}
+        self.assertTrue(any("flex_bonus_hc plus cher que flex_bonus_hp" in a for a in valider(edf(inverse))[1]))
+
+
 class Contribution(unittest.TestCase):
     def test_corps_d_issue(self):
         corps = ("### Fournisseur\n\nEDF\n\n### Source des prix\n\nhttps://exemple.fr\n\n### JSON des offres\n\n```json\n"

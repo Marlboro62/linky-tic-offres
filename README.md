@@ -39,14 +39,17 @@ Le même que le « mode IA » de MyElectricalData, ce qui permet d'échanger les
 }
 ```
 
-Il existe huit types d'offres, chacun avec ses champs de prix obligatoires :
+Il existe neuf types d'offres, chacun avec ses champs de prix obligatoires :
 - `BASE` (`base_price`) ;
 - `HC_HP` (`hc_price`, `hp_price`) ;
 - `TEMPO` (six prix `tempo_<couleur>_<hc|hp>`) ;
 - `EJP` (`ejp_normal`, `ejp_peak`) ;
 - `SEASONAL` (`hc_price_summer`, `hp_price_summer`, `hc_price_winter`, `hp_price_winter`) ;
 - `BASE_WEEKEND` (`base_price`, `base_price_weekend`) ;
-- `HC_WEEKEND` et `HC_NUIT_WEEKEND` (`hc_price`, `hp_price`, `hc_price_weekend`, `hp_price_weekend`).
+- `HC_WEEKEND` et `HC_NUIT_WEEKEND` (`hc_price`, `hp_price`, `hc_price_weekend`, `hp_price_weekend`) ;
+- `FLEX` : option Flex d'EDF, dont la catégorie (Normal, Sobriété, Bonus) est fixée au jour le jour, comme Tempo (six prix `flex_<normal|sobriete|bonus>_<hc|hp>`).
+
+Les huit premiers types sont ceux de MyElectricalData. `FLEX` est propre à ce catalogue : MyElectricalData range l'option Flex en `SEASONAL`, ce qui ne reflète pas son fonctionnement au jour et ne laisse pas de place aux jours Bonus. L'offre « Zen Week-End – Option Flex » amorcée depuis MyElectricalData est encore en `SEASONAL` : elle passera en `FLEX` par une contribution qui apportera ses six prix.
 
 Les règles communes à tous les types :
 - tous les prix sont TTC, en €/kWh, avec 6 décimales ;

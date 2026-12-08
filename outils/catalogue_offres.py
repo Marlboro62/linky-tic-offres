@@ -24,7 +24,8 @@ import unicodedata
 from datetime import date
 from typing import Any
 
-# Les 8 types d'offres et leurs champs de prix obligatoires (€/kWh TTC)
+# Les 9 types d'offres et leurs champs de prix obligatoires (€/kWh TTC). Les 8 premiers sont ceux de
+# MyElectricalData ; FLEX est propre à ce catalogue (MyElectricalData range l'option Flex en SEASONAL).
 TYPES: dict[str, tuple[str, ...]] = {
     "BASE": ("base_price",),
     "HC_HP": ("hc_price", "hp_price"),
@@ -34,12 +35,15 @@ TYPES: dict[str, tuple[str, ...]] = {
     "BASE_WEEKEND": ("base_price", "base_price_weekend"),
     "HC_WEEKEND": ("hc_price", "hp_price", "hc_price_weekend", "hp_price_weekend"),
     "HC_NUIT_WEEKEND": ("hc_price", "hp_price", "hc_price_weekend", "hp_price_weekend"),
+    # Option Flex d'EDF : catégorie fixée au jour le jour (comme Tempo), pas par saison
+    "FLEX": ("flex_normal_hc", "flex_normal_hp", "flex_sobriete_hc", "flex_sobriete_hp", "flex_bonus_hc", "flex_bonus_hp"),
 }
 # Champs facultatifs reconnus dans une variante
 OPTIONNELS = ("peak_day_price",)
 LIBELLES_TYPES = {
     "BASE": "Base", "HC_HP": "HC/HP", "TEMPO": "Tempo", "EJP": "EJP", "SEASONAL": "Saisonnier",
     "BASE_WEEKEND": "Base Week-end", "HC_WEEKEND": "HC Week-end", "HC_NUIT_WEEKEND": "HC Nuit & Week-end",
+    "FLEX": "Flex",
 }
 CHAMPS_OFFRE = ("offer_name", "offer_type", "valid_from", "valid_until", "special_conditions", "warning",
                 "deprecated", "offer_url", "source", "power_variants")
@@ -177,7 +181,9 @@ def valider(fichier: Any, *, fournisseur_attendu: str | None = None) -> tuple[li
                 avert.append(f"{ov} : champs ignorés {sorted(inconnus)}")
             for hc, hp in (("hc_price", "hp_price"), ("hc_price_summer", "hp_price_summer"),
                            ("hc_price_winter", "hp_price_winter"), ("tempo_blue_hc", "tempo_blue_hp"),
-                           ("tempo_white_hc", "tempo_white_hp"), ("tempo_red_hc", "tempo_red_hp")):
+                           ("tempo_white_hc", "tempo_white_hp"), ("tempo_red_hc", "tempo_red_hp"),
+                           ("flex_normal_hc", "flex_normal_hp"), ("flex_sobriete_hc", "flex_sobriete_hp"),
+                           ("flex_bonus_hc", "flex_bonus_hp")):
                 if isinstance(v.get(hc), (int, float)) and isinstance(v.get(hp), (int, float)) and v[hc] > v[hp]:
                     avert.append(f"{ov} : {hc} plus cher que {hp} (colonnes inversées ?)")
         avert += _incoherences(ou, [v for v in variantes if isinstance(v, dict)], TYPES[t])
