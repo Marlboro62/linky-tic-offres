@@ -77,6 +77,35 @@ def extraire_json(texte: str) -> Any:
     return json.loads(t)
 
 
+_PAR_PUISSANCE = re.compile(r"^(offre \d+ \(.*?\)), (\d+) kVA : (.*)$", re.S)
+
+
+def regrouper(messages: list[str]) -> list[str]:
+    """Un même message répété pour plusieurs puissances d'une offre devient une seule ligne :
+    « offre 5 (Zen Estival), 3, 6, 9 … 36 kVA (9 puissances) : champs ignorés … »."""
+    groupes: dict[tuple[str, str], list[str]] = {}
+    ordre: list[tuple[str, str] | str] = []
+    for m in messages:
+        r = _PAR_PUISSANCE.match(m)
+        if not r:
+            ordre.append(m)
+            continue
+        cle = (r.group(1), r.group(3))
+        if cle not in groupes:
+            groupes[cle] = []
+            ordre.append(cle)
+        groupes[cle].append(r.group(2))
+    out = []
+    for e in ordre:
+        if isinstance(e, str):
+            out.append(e)
+            continue
+        kvas = groupes[e]
+        quoi = f"{kvas[0]} kVA" if len(kvas) == 1 else f"{', '.join(kvas)} kVA ({len(kvas)} puissances)"
+        out.append(f"{e[0]}, {quoi} : {e[1]}")
+    return out
+
+
 def valider(fichier: Any, *, fournisseur_attendu: str | None = None) -> tuple[list[str], list[str]]:
     """(erreurs, avertissements) d'un fichier fournisseur ou d'une contribution."""
     err: list[str] = []
@@ -152,7 +181,7 @@ def valider(fichier: Any, *, fournisseur_attendu: str | None = None) -> tuple[li
                 if isinstance(v.get(hc), (int, float)) and isinstance(v.get(hp), (int, float)) and v[hc] > v[hp]:
                     avert.append(f"{ov} : {hc} plus cher que {hp} (colonnes inversées ?)")
         avert += _incoherences(ou, [v for v in variantes if isinstance(v, dict)], TYPES[t])
-    return err, avert
+    return regrouper(err), regrouper(avert)
 
 
 def _incoherences(ou: str, variantes: list[dict], champs: tuple[str, ...]) -> list[str]:

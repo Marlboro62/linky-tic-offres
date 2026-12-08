@@ -111,6 +111,15 @@ class PuissancesAbsentes(unittest.TestCase):
         self.assertFalse([a for a in valider(edf(p))[1] if "recopie" in a])
 
 
+class Regroupement(unittest.TestCase):
+    def test_un_message_par_offre(self):
+        o = base("2026-09-15", [3, 6, 9])
+        for v in o["power_variants"]:
+            v["super_hc_price"] = 0.09
+        _, avert = valider(edf(o))
+        self.assertEqual(avert, ["offre 1 (Tarif Bleu), 3, 6, 9 kVA (3 puissances) : champs ignorés ['super_hc_price']"])
+
+
 class Contribution(unittest.TestCase):
     def test_corps_d_issue(self):
         corps = ("### Fournisseur\n\nEDF\n\n### Source des prix\n\nhttps://exemple.fr\n\n### JSON des offres\n\n```json\n"
@@ -118,6 +127,7 @@ class Contribution(unittest.TestCase):
         ok, texte, data = rapport(corps)
         self.assertTrue(ok, texte)
         self.assertIn("nouvelle grille", texte)
+        self.assertIn("| Reprises de la grille existante |", texte)
         ok, texte, _ = rapport(corps.replace("### Fournisseur\n\nEDF", "### Fournisseur\n\nEngie"))
         self.assertFalse(ok)
 

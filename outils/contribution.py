@@ -43,10 +43,11 @@ def rapport(corps: str) -> tuple[bool, str, dict | None]:
         existant = json.loads(chemin.read_text(encoding="utf-8")) if chemin.exists() else None
         if existant is None:
             lignes += ["🆕 Nouveau fournisseur dans le catalogue.", ""]
-        lignes += ["| Offre | Début | Fin | Puissances | Effet |", "|---|---|---|---|---|"]
+        lignes += ["| Offre | Début | Fin | Puissances | Reprises de la grille existante | Effet |", "|---|---|---|---|---|---|"]
         differences = comparer(existant, data)
         for d in differences:
-            lignes.append(f"| {d['offre']} | {d['valid_from'] or '—'} | {d['valid_until'] or '—'} | {d['puissances']} | {ETATS[d['etat']]} |")
+            reprises = ", ".join(map(str, d["puissances_reprises"])) + " kVA" if d["puissances_reprises"] else "—"
+            lignes.append(f"| {d['offre']} | {d['valid_from'] or '—'} | {d['valid_until'] or '—'} | {d['puissances']} | {reprises} | {ETATS[d['etat']]} |")
         avert = avertissements_fusion(differences) + avert
     if avert:
         lignes += ["", "⚠️ **Avertissements**", ""] + [f"- {a}" for a in avert[:50]]
