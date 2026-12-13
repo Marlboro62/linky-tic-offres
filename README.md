@@ -85,3 +85,8 @@ python outils/construire.py --verifier
 Le catalogue a été amorcé le 8 décembre 2026 à partir du catalogue communautaire public de [MyElectricalData](https://myelectricaldata.fr) (offres et historique des grilles), dont il reprend le format. Merci à ses contributeurs. Les ajouts suivants viennent des contributions de ce dépôt.
 
 Les prix sont donnés à titre indicatif. Seule la grille officielle du fournisseur fait foi.
+
+## Licence
+
+Les données de ce dépôt sont publiées sous licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr). Vous pouvez les utiliser, les copier et les adapter, y compris commercialement, à condition de citer **Marlboro62 / linky-tic-offres** et d'indiquer les modifications éventuelles.
+
