@@ -122,11 +122,11 @@ class Regroupement(unittest.TestCase):
 
 class Sources(unittest.TestCase):
     def test_la_source_du_fichier_est_gardee_chaque_grille_a_la_sienne(self):
-        avant = {**edf(tempo("2025-02-01")), "data_source": "Amorçage MyElectricalData"}
+        avant = {**edf(tempo("2025-02-01")), "data_source": "Saisie initiale"}
         contribution = {**edf(tempo("2026-08-01", tempo_red_hp=0.75)), "data_source": "https://edf.fr/grille.pdf",
                         "extraction_date": "2026-12-08"}
         apres = fusionner(avant, contribution)
-        self.assertEqual(apres["data_source"], "Amorçage MyElectricalData")
+        self.assertEqual(apres["data_source"], "Saisie initiale")
         nouvelle = apres["offers"][-1]
         self.assertEqual(nouvelle["source"], "https://edf.fr/grille.pdf (relevé du 2026-12-08)")
         self.assertNotIn("source", apres["offers"][0])
@@ -149,7 +149,7 @@ class Flex(unittest.TestCase):
 
 
 class TypeEtNom(unittest.TestCase):
-    """MyElectricalData #256 : « FlexiWatt Nuit & Week-end » typée HC_HP, week-end compté en heures pleines."""
+    """« FlexiWatt Nuit & Week-end » typée HC_HP, week-end compté en heures pleines."""
 
     def hc_hp(self, nom, type_="HC_HP", **extra):
         return {"provider_name": "Enercoop", "offers": [{"offer_name": nom, "offer_type": type_, "valid_from": "2026-08-01",

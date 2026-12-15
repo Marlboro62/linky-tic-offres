@@ -12,11 +12,10 @@ Il alimente l'add-on Home Assistant **Linky TIC**, qui calcule vos coûts à par
 | `catalogue.json` | Tous les fournisseurs, assemblés par `outils/construire.py` (ne pas modifier à la main) |
 | `outils/catalogue_offres.py` | Format, validation, fusion des contributions (sans dépendance) |
 | `outils/contribution.py` | Traitement d'une contribution déposée en issue |
-| `outils/amorcer_depuis_med.py` | Amorçage initial depuis le catalogue de MyElectricalData |
 
 ### Format
 
-Le même que le « mode IA » de MyElectricalData, ce qui permet d'échanger les JSON entre les deux projets :
+Chaque fichier fournisseur suit ce format :
 
 ```json
 {
@@ -49,7 +48,7 @@ Il existe neuf types d'offres, chacun avec ses champs de prix obligatoires :
 - `HC_WEEKEND` et `HC_NUIT_WEEKEND` (`hc_price`, `hp_price`, `hc_price_weekend`, `hp_price_weekend`) ;
 - `FLEX` : option Flex d'EDF, dont la catégorie (Normal, Sobriété, Bonus) est fixée au jour le jour, comme Tempo (six prix `flex_<normal|sobriete|bonus>_<hc|hp>`).
 
-Les huit premiers types sont ceux de MyElectricalData. `FLEX` est propre à ce catalogue : MyElectricalData range l'option Flex en `SEASONAL`, ce qui ne reflète pas son fonctionnement au jour et ne laisse pas de place aux jours Bonus. L'offre « Zen Week-End – Option Flex » amorcée depuis MyElectricalData est encore en `SEASONAL` : elle passera en `FLEX` par une contribution qui apportera ses six prix.
+`FLEX` couvre l'option Flex d'EDF, dont la catégorie change au jour le jour, avec ses jours Bonus. L'offre « Zen Week-End – Option Flex » est encore en `SEASONAL` : elle passera en `FLEX` par une contribution qui apportera ses six prix.
 
 Les règles communes à tous les types :
 - tous les prix sont TTC, en €/kWh, avec 6 décimales ;
@@ -82,7 +81,7 @@ python outils/construire.py --verifier
 
 ## Source des données
 
-Le catalogue a été amorcé le 8 décembre 2026 à partir du catalogue communautaire public de [MyElectricalData](https://myelectricaldata.fr) (offres et historique des grilles), dont il reprend le format. Merci à ses contributeurs. Les ajouts suivants viennent des contributions de ce dépôt.
+Le catalogue a été constitué le 8 décembre 2026, puis complété par les contributions de ce dépôt.
 
 Les prix sont donnés à titre indicatif. Seule la grille officielle du fournisseur fait foi.
 

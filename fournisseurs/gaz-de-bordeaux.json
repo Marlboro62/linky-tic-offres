@@ -1,6 +1,6 @@
 {
  "provider_name": "Gaz de bordeaux",
- "data_source": "Amorçage depuis le catalogue communautaire public de MyElectricalData (myelectricaldata.fr)",
+ "data_source": "Catalogue Linky TIC, saisie initiale du 8 décembre 2026",
  "extraction_date": "2026-12-08",
  "offers": [
   {

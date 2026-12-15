@@ -3,7 +3,7 @@
 Bibliothèque sans dépendance (Python 3.11+), partagée entre le dépôt public `linky-tic-offres` et l'add-on
 Linky TIC (copie identique : linky_tic/app/linky_tic/catalogue_offres.py ; source : outils/catalogue_offres.py du dépôt).
 
-Format d'un fichier fournisseur (le même que le prompt « Mode IA » de MyElectricalData) :
+Format d'un fichier fournisseur :
 
     {
       "provider_name": "EDF",
@@ -24,8 +24,8 @@ import unicodedata
 from datetime import date
 from typing import Any
 
-# Les 9 types d'offres et leurs champs de prix obligatoires (€/kWh TTC). Les 8 premiers sont ceux de
-# MyElectricalData ; FLEX est propre à ce catalogue (MyElectricalData range l'option Flex en SEASONAL).
+# Les 9 types d'offres et leurs champs de prix obligatoires (€/kWh TTC). FLEX couvre l'option Flex d'EDF,
+# dont la catégorie (Normal, Sobriété, Bonus) est fixée au jour le jour.
 TYPES: dict[str, tuple[str, ...]] = {
     "BASE": ("base_price",),
     "HC_HP": ("hc_price", "hp_price"),
@@ -196,7 +196,7 @@ TYPES_WEEKEND = ("BASE_WEEKEND", "HC_WEEKEND", "HC_NUIT_WEEKEND")
 
 def _type_et_nom(ou: str, nom: str, t: str) -> list[str]:
     """Type qui contredit le nom de l'offre : erreur fréquente des catalogues et des IA (par exemple « FlexiWatt
-    Nuit & Week-end » typée HC_HP, dont le week-end serait compté en heures pleines : MyElectricalData #256)."""
+    Nuit & Week-end » typée HC_HP, dont le week-end serait compté en heures pleines)."""
     n = nom.casefold().replace("-", " ")
     avert = []
     if ("week end" in n or "weekend" in n) and t not in (*TYPES_WEEKEND, "FLEX"):  # une option Flex a sa propre grille
